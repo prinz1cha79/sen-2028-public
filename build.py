@@ -25,7 +25,15 @@ def main():
         for name,obj in [('versions',state),('notes',bundle['notes']),('library',bundle['library'])]:write(ROOT/'data'/f'{name}.json',obj)
     dist=ROOT/'dist'
     dist.mkdir(exist_ok=True);client=dist/'client';client.mkdir(exist_ok=True)
-    for name in ['vendor','자료','data']:shutil.copytree(ROOT/name,client/name,dirs_exist_ok=True,ignore=shutil.ignore_patterns('대학별원문'))
+    for name in ['vendor','data']:shutil.copytree(ROOT/name,client/name,dirs_exist_ok=True)
+    shutil.copytree(ROOT/'자료',client/'자료',dirs_exist_ok=True,ignore=shutil.ignore_patterns('대학별원문'))
+    # stored/*.pdf (R2 키)와 대학별원문/*.pdf(원본)는 같은 sha 파일. 정적 호스팅에서 stored/ URL이 열리도록 복사.
+    raw_dir=ROOT/'자료/참고자료/대학별원문'
+    stored_dir=client/'stored';stored_dir.mkdir(parents=True,exist_ok=True)
+    if raw_dir.is_dir():
+        for pdf in raw_dir.glob('*.pdf'):
+            shutil.copyfile(pdf,stored_dir/f'{pdf.name}')
+    (client/'.nojekyll').write_text('',encoding='utf-8')
     shutil.copytree(ROOT/'src',client/'app',dirs_exist_ok=True);shutil.copyfile(ROOT/'src/index.html',client/'index.html')
     revision=hashlib.sha256(b''.join((ROOT/'data'/f).read_bytes() for f in ['versions.json','notes.json','library.json'])).hexdigest()
     write(client/'data/release.json',{'revision':revision})

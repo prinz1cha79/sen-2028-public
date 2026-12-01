@@ -1,8 +1,10 @@
-import { attachEditor } from '/app/editor.js';
-import { makeContinuousReader } from '/app/reader.js';
-import { initializeStore, updateStore, resolvePDF, exportChanges, migrateLegacy } from '/app/storage.js';
-import * as pdfjs from '/vendor/pdfjs/build/pdf.mjs';
-pdfjs.GlobalWorkerOptions.workerSrc='/vendor/pdfjs/build/pdf.worker.mjs';
+import { attachEditor } from './editor.js';
+import { makeContinuousReader } from './reader.js';
+import { initializeStore, updateStore, resolvePDF, exportChanges, migrateLegacy } from './storage.js';
+import * as pdfjs from '../vendor/pdfjs/build/pdf.mjs';
+pdfjs.GlobalWorkerOptions.workerSrc=new URL('../vendor/pdfjs/build/pdf.worker.mjs',import.meta.url).toString();
+const CMAP_URL=new URL('../vendor/pdfjs/cmaps/',import.meta.url).toString();
+const STANDARD_FONT_URL=new URL('../vendor/pdfjs/standard_fonts/',import.meta.url).toString();
 const $=id=>document.getElementById(id);
 const create=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
 let library,notes,state,token,activeNote=null,reference=null,edit=null,editingVersion=null,noteEditor;
@@ -14,7 +16,7 @@ const pageOkay=(n,v=version())=>['verified','matched'].includes(mappingFor(n,v).
 function notify(text){$('toast').textContent=text;$('toast').hidden=false;clearTimeout(notify.timer);notify.timer=setTimeout(()=>$('toast').hidden=true,4500);}
 async function api(route,data,options={}){return updateStore(route,data,options);}
 async function loadPDF(file){
-  if(!cache.has(file))cache.set(file,pdfjs.getDocument({url:await resolvePDF(file),cMapUrl:'/vendor/pdfjs/cmaps/',cMapPacked:true,standardFontDataUrl:'/vendor/pdfjs/standard_fonts/'}).promise);
+  if(!cache.has(file))cache.set(file,pdfjs.getDocument({url:await resolvePDF(file),cMapUrl:CMAP_URL,cMapPacked:true,standardFontDataUrl:STANDARD_FONT_URL}).promise);
   return cache.get(file);
 }
 let restoring=false,saveTimer,refSaveTimer;
@@ -144,7 +146,7 @@ $('uploadSen').onchange=async event=>{
   const input=event.target;input.disabled=true;
   try{
     if(file.size>80*1048576)throw Error('80MB 이하 PDF를 선택해 주세요.');
-    const buffer=await file.arrayBuffer();const newDoc=await pdfjs.getDocument({data:new Uint8Array(buffer.slice(0)),cMapUrl:'/vendor/pdfjs/cmaps/',cMapPacked:true,standardFontDataUrl:'/vendor/pdfjs/standard_fonts/'}).promise;
+    const buffer=await file.arrayBuffer();const newDoc=await pdfjs.getDocument({data:new Uint8Array(buffer.slice(0)),cMapUrl:CMAP_URL,cMapPacked:true,standardFontDataUrl:STANDARD_FONT_URL}).promise;
     $('uploadStatus').textContent='새 SEN을 별도 파일로 보관하는 중…';
     const previous=version();const result=await api('/api/sen?name='+encodeURIComponent(file.name),null,{headers:{'Content-Type':'application/pdf','X-Pdf-Pages':String(newDoc.numPages)},body:buffer});
     if(result.duplicate){$('uploadStatus').textContent='동일한 PDF가 이미 보관되어 있습니다. 기존 버전의 필기 위치를 유지합니다.';await activate(result.version.id);await newDoc.destroy();return;}
@@ -197,7 +199,7 @@ async function init(){
   try{const data=await initializeStore();({library,notes,state,token}=data);renderColleges();renderLibrary();$('versionLabel').textContent=version().name;
     // Every fresh visit or reload starts with the SEN contents page alone.
     sen.zoom=1;await sen.open(version().file,3,0);await indexColleges();
-    $('syncStatus').textContent='사이트 저장소 연결됨';
+    $('syncStatus').textContent=data.static?'읽기 전용 열람 중 (GitHub Pages)':'사이트 저장소 연결됨';
   }catch(e){$('senLoading').hidden=false;$('senLoading').textContent='뷰어를 열지 못했습니다. '+e.message;}
   finally{restoring=false;}
 }
