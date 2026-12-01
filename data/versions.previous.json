@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "activeVersionId": "sen-2026-10-14",
+  "versions": [
+    {
+      "id": "sen-2026-10-14",
+      "name": "SEN 프리뷰 · V.10월14일",
+      "file": "자료/SEN/sen-2026-10-14.pdf",
+      "pageCount": 335,
+      "createdAt": "2026-11-17",
+      "mappings": {
+        "n-001": {
+          "page": 138,
+          "rect": [
+            376,
+            426,
+            551,
+            451
+          ],
+          "status": "verified"
+        },
+        "n-002": {
+          "page": 138,
+          "rect": [
+            270,
+            223,
+            551,
+            239
+          ],
+          "status": "verified"
+        },
+        "n-003": {
+          "page": 138,
+          "rect": [
+            285,
+            468,
+            551,
+            483
+          ],
+          "status": "verified"
+        },
+        "n-004": {
+          "page": 197,
+          "rect": [
+            236,
+            190,
+            551,
+            208
+          ],
+          "status": "verified"
+        },
+        "n-005": {
+          "page": 197,
+          "rect": [
+            414,
+            271,
+            551,
+            291
+          ],
+          "status": "verified"
+        },
+        "n-006": {
+          "page": 197,
+          "rect": [
+            236,
+            408,
+            551,
+            427
+          ],
+          "status": "verified"
+        },
+        "n-007": {
+          "page": 241,
+          "rect": [
+            180,
+            161,
+            551,
+            177
+          ],
+          "status": "verified"
+        },
+        "n-008": {
+          "page": 241,
+          "rect": [
+            180,
+            427,
+            552,
+            445
+          ],
+          "status": "verified"
+        },
+        "n-009": {
+          "page": 241,
+          "rect": [
+            290,
+            397,
+            552,
+            424
+          ],
+          "status": "verified"
+        },
+        "n-010": {
+          "page": 241,
+          "rect": [
+            327,
+            505,
+            552,
+            520
+          ],
+          "status": "verified"
+        },
+        "n-011": {
+          "page": 241,
+          "rect": [
+            400,
+            520,
+            552,
+            535
+          ],
+          "status": "verified"
+        },
+        "n-012": {
+          "page": 138,
+          "rect": [
+            238,
+            371,
+            551,
+            391
+          ],
+          "status": "verified"
+        },
+        "n-013": {
+          "page": 138,
+          "rect": [
+            441,
+            582,
+            551,
+            626
+          ],
+          "status": "verified"
+        },
+        "n-014": {
+          "page": 139,
+          "rect": [
+            382,
+            67,
+            551,
+            87
+          ],
+          "status": "verified"
+        },
+        "n-015": {
+          "page": 139,
+          "rect": [
+            430,
+            114,
+            551,
+            153
+          ],
+          "status": "verified"
+        },
+        "n-016": {
+          "page": 139,
+          "rect": [
+            240,
+            232,
+            551,
+            252
+          ],
+          "status": "verified"
+        },
+        "n-017": {
+          "page": 140,
+          "rect": [
+            250,
+            435,
+            550,
+            485
+          ],
+          "status": "verified"
+        },
+        "n-018": {
+          "page": 140,
+          "rect": [
+            250,
+            497,
+            550,
+            548
+          ],
+          "status": "verified"
+        },
+        "n-019": {
+          "page": 197,
+          "rect": [
+            236,
+            454,
+            551,
+            478
+          ],
+          "status": "verified"
+        },
+        "n-020": {
+          "page": 198,
+          "rect": [
+            212,
+            604,
+            550,
+            648
+          ],
+          "status": "verified"
+        },
+        "n-021": {
+          "page": 198,
+          "rect": [
+            45,
+            662,
+            289,
+            718
+          ],
+          "status": "verified"
+        },
+        "n-022": {
+          "page": 198,
+          "rect": [
+            306,
+            662,
+            550,
+            718
+          ],
+          "status": "verified"
+        },
+        "n-023": {
+          "page": 198,
+          "rect": [
+            45,
+            730,
+            289,
+            783
+          ],
+          "status": "verified"
+        },
+        "n-024": {
+          "page": 198,
+          "rect": [
+            306,
+            730,
+            550,
+            783
+          ],
+          "status": "verified"
+        },
+        "n-025": {
+          "page": 241,
+          "rect": [
+            240,
+            555,
+            551,
+            580
+          ],
+          "status": "verified"
+        },
+        "n-026": {
+          "page": 241,
+          "rect": [
+            240,
+            765,
+            551,
+            789
+          ],
+          "status": "verified"
+        },
+        "n-027": {
+          "page": 242,
+          "rect": [
+            46,
+            194,
+            550,
+            224
+          ],
+          "status": "verified"
+        },
+        "n-028": {
+          "page": 242,
+          "rect": [
+            247,
+            336,
+            550,
+            356
+          ],
+          "status": "verified"
+        },
+        "n-029": {
+          "page": 245,
+          "rect": [
+            378,
+            122,
+            550,
+            188
+          ],
+          "status": "verified"
+        },
+        "n-030": {
+          "page": 245,
+          "rect": [
+            80,
+            279,
+            550,
+            328
+          ],
+          "status": "verified"
+        },
+        "n-031": {
+          "page": 245,
+          "rect": [
+            80,
+            344,
+            550,
+            393
+          ],
+          "status": "verified"
+        }
+      }
+    }
+  ]
+}

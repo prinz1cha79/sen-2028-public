@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SEN 단권화 · 2028 진학 자료실</title>
+  <link rel="stylesheet" href="/vendor/pdfjs/web/pdf_viewer.css">
+  <link rel="stylesheet" href="/app/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <a class="brand" href="/" aria-label="SEN 첫 화면"><span class="brand-mark">S</span><span>SEN 단권화<small>2028 진학 자료실</small></span></a>
+    <label class="college-picker"><span class="sr-only">대학 바로가기</span><select id="collegeSelect" aria-label="대학 바로가기"><option>전체 대학</option></select></label><span id="syncStatus" role="status" class="sync-status">사이트 연결 중…</span>
+    <div class="header-actions"><button id="newNote">＋ 필기</button><button id="manageNotes">필기 목록</button><label class="edit-toggle"><input id="editMode" type="checkbox">편집</label><button id="libraryBtn">참고자료 <span id="docCount"></span></button><button id="versionsBtn" class="primary">SEN 버전 관리</button></div>
+  </header>
+  <main class="workspace">
+    <aside hidden class="sidebar" aria-label="대학 및 필기 탐색">
+      <div class="sidebar-heading">대학 바로가기</div>
+      <nav id="colleges"></nav>
+      <div class="notes-heading"><h2>이 페이지의 필기</h2><span id="noteCount">0</span></div>
+      <label class="search"><span class="sr-only">필기 검색</span><input id="search" type="search" placeholder="필기 내용 검색" autocomplete="off"></label>
+      <div id="noteList" class="note-list"></div>
+      <footer class="sidebar-footer"><span class="dot"></span>비공개 진학 자료실<small>원본 보존 · 참고자료는 클릭할 때 열기</small></footer>
+    </aside>
+    <section class="reader-layout" id="readerLayout">
+      <section class="document-panel main-panel" aria-label="SEN 프리뷰">
+        <div class="document-title sen-heading"><div><span class="eyebrow">기준 자료</span><h1 id="senTitle">쎈(SEN) 진학 프리뷰</h1></div><span id="versionLabel" class="version-pill">V.10월14일</span></div>
+        <div class="toolbar pane-toolbar" id="senToolbar" aria-label="왼쪽 SEN PDF 도구"><strong class="pane-label">SEN</strong>
+          <div class="pagination"><button id="senPrev" aria-label="SEN 이전 페이지">‹</button><label><input id="senPage" type="number" min="1" value="3" aria-label="SEN PDF 페이지"> <span id="senTotal">/ 335</span></label><button id="senNext" aria-label="SEN 다음 페이지">›</button></div>
+          <div class="zoom"><button id="senZoomOut" aria-label="SEN 축소">−</button><button id="senFit" title="화면 너비에 맞춤">너비 맞춤</button><button id="senZoomIn" aria-label="SEN 확대">＋</button></div>
+          <label class="toggle"><input id="showNotes" type="checkbox" checked>필기 표시</label>
+        </div>
+        <div id="placementHint" class="edit-bar" hidden>필기를 넣을 PDF의 빈 곳을 클릭하세요.<button id="cancelNewNote">취소</button></div><div id="editBar" class="edit-bar" hidden><span>필기를 끌어 위치를 맞춘 후 확정하세요.</span><button id="confirmPlacement" class="primary">위치 확정·저장</button><button id="cancelPlacement">취소</button></div>
+        <div class="canvas-scroll" id="senScroll" tabindex="0"><div class="page-stage" id="senStage"><canvas id="senCanvas"></canvas><div class="textLayer" id="senText"></div><div id="senLinks" class="link-layer"></div><div id="noteOverlay" class="note-overlay"></div></div><div class="loading" id="senLoading">SEN 프리뷰를 여는 중…</div></div>
+        <div class="reader-footer"><span id="senStatus">PDF를 불러오는 중</span></div>
+      </section>
+      <div class="splitter" id="splitter" role="separator" aria-label="참고자료 창 너비" aria-orientation="vertical" tabindex="0" hidden></div>
+      <section class="document-panel source-panel" id="sourcePanel" aria-label="참고자료" hidden>
+        <div class="document-title"><div><span class="eyebrow">연결된 근거</span><h2 id="sourceTitle">참고자료</h2></div></div>
+        <div class="toolbar pane-toolbar" id="refToolbar" aria-label="오른쪽 참고 PDF 도구"><button id="referenceInfo" class="pane-label reference-name" popovertarget="sourceContext" title="참고자료 제목·출처 정보"><span>참고</span><span id="sourceDocName">참고자료</span></button><div class="pagination"><button id="refPrev" aria-label="참고자료 이전 페이지">‹</button><label><input id="refPage" type="number" min="1" value="1" aria-label="참고자료 PDF 페이지"> <span id="refTotal"></span></label><button id="refNext" aria-label="참고자료 다음 페이지">›</button></div><div class="zoom"><button id="refZoomOut" aria-label="참고자료 축소">−</button><button id="refFit">너비 맞춤</button><button id="refZoomIn" aria-label="참고자료 확대">＋</button></div><button id="closeSource" aria-label="참고자료 닫기" title="참고자료 닫기">✕</button></div>
+        <div class="source-context" id="sourceContext" popover><p id="sourceKind"></p><div id="sourceTargets" class="source-targets"></div><details><summary>연결한 필기·출처 정보</summary><p id="sourceNote"></p><a id="sourceOriginal" target="_blank" rel="noopener noreferrer">원문 사이트 열기 ↗</a><p id="sourceVia" class="muted"></p></details></div>
+        <div class="canvas-scroll" id="refScroll" tabindex="0"><div class="page-stage" id="refStage"><canvas id="refCanvas"></canvas><div class="textLayer" id="refText"></div><div id="refLinks" class="link-layer"></div></div><div class="loading" id="refLoading" hidden>참고자료를 여는 중…</div></div>
+        <div class="reader-footer"><span id="refStatus"></span><button id="returnSen">SEN으로 돌아가기</button></div>
+      </section>
+    </section>
+  </main>
+  <dialog id="libraryDialog"><div class="dialog-heading"><div><span class="eyebrow">같은 자료는 한 번만 보관</span><h2>참고자료 보관함</h2></div><button data-close="libraryDialog" aria-label="보관함 닫기">✕</button></div><p class="muted">반복 활용하는 PDF만 보관합니다. 일회성 웹 자료는 필기에 원문 링크를 남겼습니다.</p><label class="upload"><strong>참고 PDF 추가</strong><input id="uploadReference" type="file" accept="application/pdf,.pdf"></label><p id="referenceUploadStatus" role="status"></p><div id="libraryList"></div></dialog>
+  <dialog id="versionsDialog"><div class="dialog-heading"><div><span class="eyebrow">PDF와 필기 정보를 분리해서 보관</span><h2>SEN 버전 관리</h2></div><button data-close="versionsDialog" aria-label="버전 관리 닫기">✕</button></div>
+    <p class="muted">새 SEN을 추가해도 기존 PDF와 필기는 지워지지 않습니다. 배치가 같은 페이지는 자동 연결하고, 달라진 페이지는 검토 대상으로 남깁니다.</p>
+    <label class="upload"><strong>새 SEN PDF 추가</strong><span>80MB 이하 · 사이트에 PDF 저장</span><input id="uploadSen" type="file" accept="application/pdf,.pdf"></label>
+    <p class="muted">추가한 SEN과 필기 위치는 사이트에 저장됩니다. 다른 기기에서도 같은 계정으로 열면 이어서 볼 수 있습니다.</p><button id="exportChanges">사이트 전체 백업 내려받기</button><button id="migrateLegacy">이 브라우저의 이전 필기 가져오기</button><p id="uploadStatus" role="status"></p><div id="versionList"></div><div id="mappingEditor" hidden><h3>필기 연결 확인</h3><p class="muted">내용과 배치가 바뀐 필기는 쪽수와 위치를 확인해야 화면에 표시됩니다. 참고자료 연결은 그대로 유지됩니다.</p><div id="mappingList"></div></div>
+  </dialog>
+  
+<dialog id="noteEditor"><div class="dialog-heading"><h2 id="noteEditorTitle">빨간 필기</h2><button data-close="noteEditor" aria-label="필기 편집 닫기">✕</button></div>
+<form id="noteForm"><label>필기 내용 · 출처 표기도 함께 적기<textarea id="noteText" rows="5" maxlength="4000" required placeholder="핵심 설명\n[출처 · PDF 12쪽]"></textarea></label>
+<div class="editor-grid"><label>대학<input id="noteCollege" list="collegeNames"></label><label>글자 크기<input id="noteFont" type="number" min="4" max="30" step="0.5" value="6" required></label><label>SEN PDF 쪽수<input id="notePageNumber" type="number" min="1" required></label></div>
+<details><summary>필기 위치와 크기</summary><div class="editor-grid"><label>왼쪽 X<input id="noteX" type="number" min="0" step="0.1" required></label><label>위쪽 Y<input id="noteY" type="number" min="0" step="0.1" required></label><label>너비<input id="noteWidth" type="number" min="15" step="0.1" required></label><label>높이<input id="noteHeight" type="number" min="10" step="0.1" required></label></div></details>
+<h3>출처 PDF 연결</h3><p class="muted">PDF 파일의 실제 쪽수를 입력하세요. 연결을 여러 개 추가할 수 있습니다.</p><div id="noteTargets"></div><div class="editor-actions"><button id="addTarget" type="button">PDF 연결 추가</button><button id="linkVisibleSource" type="button">지금 열린 참고 쪽 연결</button></div>
+<label>원문 웹 주소<input id="noteURL" type="url" placeholder="https://"></label><p id="noteSaveStatus" role="status"></p><div class="editor-actions"><button id="saveNote" class="primary" type="submit">사이트에 저장</button><button id="moveNote" type="button">위치 옮기기</button><button id="deleteNote" class="danger" type="button">삭제</button></div></form></dialog>
+<dialog id="manageDialog"><div class="dialog-heading"><h2>전체 대학 필기 목록</h2><button data-close="manageDialog" aria-label="필기 목록 닫기">✕</button></div><input id="manageSearch" type="search" placeholder="대학명·필기 검색" aria-label="전체 필기 검색"><label><input id="showDeleted" type="checkbox">삭제함 보기</label><div id="manageList"></div></dialog><datalist id="collegeNames"></datalist>
+
+<div id="toast" role="status" hidden></div>
+  <script type="module" src="/app/app.js"></script>
+</body>
+</html>

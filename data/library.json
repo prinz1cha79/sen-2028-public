@@ -1,0 +1,2247 @@
+{
+  "schemaVersion": 1,
+  "title": "SEN 단권화 · 전체 대학",
+  "checkedAt": "2026-11-17",
+  "documents": {
+    "sen-original": {
+      "id": "sen-original",
+      "title": "SEN 프리뷰 · 2026.10.14",
+      "file": "자료/SEN/sen-2026-10-14-clean.pdf",
+      "college": "공통",
+      "url": "",
+      "pageCount": 335,
+      "printedOffset": 0,
+      "kind": "SEN 사본 · 기존 필기는 편집 가능한 웹 필기로 분리",
+      "via": "",
+      "sha256": "e7a48b8e8e5ed71c9de0f4b592e2c365f8f641ac73042ea72b875389fb7645d3",
+      "bytes": 7198254,
+      "originalSha256": "fef262a0ca747937f4bde156313307d1202c99eb25605ae67b54ab047f1463b5"
+    },
+    "korea-plan": {
+      "id": "korea-plan",
+      "title": "고려대 2028 입학전형시행계획",
+      "file": "자료/참고자료/고려대/2028_입학전형시행계획.pdf",
+      "college": "고려대",
+      "url": "https://oku.korea.ac.kr/oku/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1791&BOARD_SEQ=5&CONTENTS_NO=2&MENU_ID=750&SITE_NO=2",
+      "pageCount": 35,
+      "printedOffset": 1,
+      "kind": "대학 공식 PDF",
+      "via": "",
+      "sha256": "57280290e01288001ef7101b9684a240022027a79d14288f7af97e8d75fb585a",
+      "bytes": 282398
+    },
+    "korea-subjects": {
+      "id": "korea-subjects",
+      "title": "고려대 2028 이후 권장이수과목",
+      "file": "자료/참고자료/고려대/2028이후_자연계열_권장이수과목.pdf",
+      "college": "고려대",
+      "url": "https://oku.korea.ac.kr/oku/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=1727&BOARD_SEQ=5&MENU_ID=750&SITE_NO=2",
+      "pageCount": 2,
+      "printedOffset": 0,
+      "kind": "대학 공식 PDF",
+      "via": "입학처 공식 자료의 학교 재게시본",
+      "sha256": "95a713cc0b87544e1aacaf0139a8c1086dcec0997be1132f58ec6be8bf6aa571",
+      "bytes": 32577
+    },
+    "yonsei-plan": {
+      "id": "yonsei-plan",
+      "title": "연세대 2028 입학전형 시행계획",
+      "file": "자료/참고자료/연세대/2028_입학전형시행계획.pdf",
+      "college": "연세대",
+      "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_plan.pdf",
+      "pageCount": 35,
+      "printedOffset": 4,
+      "kind": "대학 공식 PDF",
+      "via": "",
+      "sha256": "2bc7f42304374cba302285866697d9416f507e3d6a0d8dbf25a5274f8429b524",
+      "bytes": 311284
+    },
+    "yonsei-subjects": {
+      "id": "yonsei-subjects",
+      "title": "연세대 2028 전공연계과목 가이드라인",
+      "file": "자료/참고자료/연세대/2028_전공연계과목_가이드라인.pdf",
+      "college": "연세대",
+      "url": "https://www2.yonsei.ac.kr/entrance/plan/2028_guide.pdf",
+      "pageCount": 3,
+      "printedOffset": 0,
+      "kind": "대학 공식 PDF",
+      "via": "",
+      "sha256": "bbb2c650981138b154d837f6ccccc5a9e13613a5abcbc2cd184d2427c2afd315",
+      "bytes": 74647
+    },
+    "snu-record-research": {
+      "id": "snu-record-research",
+      "title": "서울대 학생부 기반 면접 문항 개발 연구",
+      "file": "자료/참고자료/서울대/학생부기반_역량평가면접_문항개발연구.pdf",
+      "college": "서울대",
+      "url": "https://admission.snu.ac.kr/materials/downloads/others?bbsidx=167063&md=v",
+      "pageCount": 210,
+      "printedOffset": 8,
+      "kind": "대학 연구보고서 · 확정 요강 아님",
+      "via": "공식 첨부 불통으로 재게시본 대조",
+      "sha256": "322fc094f93b48988f2df545d1dffb106e37c6e61c59cbf3c10e5981c21d2e0b",
+      "bytes": 2762424
+    },
+    "snu-interview-research": {
+      "id": "snu-interview-research",
+      "title": "서울대 일반면접 고교현장 지도역량 연구",
+      "file": "자료/참고자료/서울대/일반전형_역량평가면접_설계운영연구.pdf",
+      "college": "서울대",
+      "url": "https://snuarori.snu.ac.kr/admission/warehouse?dataidx=60&md=download",
+      "pageCount": 123,
+      "printedOffset": 7,
+      "kind": "대학 연구보고서 · 확정 요강 아님",
+      "via": "공식 첨부 불통으로 재게시본 대조",
+      "sha256": "cedab7d215e862455cbab35abef923616b8a1cb2c60c2e9dbf734beef302c03d",
+      "bytes": 1382842
+    },
+    "seoul-guide": {
+      "id": "seoul-guide",
+      "title": "고1·2 진학지도 자료집 · 서울교육청",
+      "file": "자료/참고자료/공통/고1_2_진학지도자료집_2026.pdf",
+      "college": "공통",
+      "url": "",
+      "pageCount": 426,
+      "printedOffset": 0,
+      "kind": "교육청 공통 자료집 · 적용 학년도 확인",
+      "via": "사용자 제공 원본의 사본",
+      "sha256": "a750353b568b7c3d0895b900c9f00c48f9e7563df83dd0ab0e2acc8374b01648",
+      "bytes": 13925062,
+      "bookmarks": [
+        {
+          "title": "2028·2029 전형 준비",
+          "page": 48
+        },
+        {
+          "title": "교과전형 정성평가",
+          "page": 72
+        },
+        {
+          "title": "학종 평가 비교",
+          "page": 100
+        }
+      ]
+    },
+    "jeonbuk-analysis": {
+      "id": "jeonbuk-analysis",
+      "title": "2028 시행계획 분석 · 전북교육청",
+      "file": "자료/참고자료/공통/2028_시행계획분석_전북교육청.pdf",
+      "college": "공통",
+      "url": "",
+      "pageCount": 132,
+      "printedOffset": 2,
+      "kind": "교육청 공통 자료집 · 적용 학년도 확인",
+      "via": "사용자 제공 원본의 사본",
+      "sha256": "a92a57471d52d38b7728621c1c4ede428733057857f7023de0b83733fdb1a6ca",
+      "bytes": 1984110,
+      "bookmarks": [
+        {
+          "title": "서울대",
+          "page": 3
+        },
+        {
+          "title": "고려대",
+          "page": 11
+        },
+        {
+          "title": "연세대",
+          "page": 7
+        }
+      ]
+    },
+    "ref-f5e82d4c83c8a30ff117": {
+      "id": "ref-f5e82d4c83c8a30ff117",
+      "title": "2028_성신여대_시행계획.pdf",
+      "file": "자료/참고자료/현행공식/성신여대_2028_시행계획_20261119확인.pdf",
+      "sha256": "4380b8e75cf44f5d1b3b8f1befeabb74d4c1810f4f3c08eec3722fb23703e7d3",
+      "bytes": 1163350,
+      "pageCount": 32,
+      "printedOffset": 0,
+      "college": "성신여대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://ipsi.sungshin.ac.kr/guide/dataroom.htm?bbsid=notice&bltn_seq=35932&ctg_cd=all&mode=view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://ipsi.sungshin.ac.kr/bbs/filedown.php?bbsid=notice&file_seq=2944&save_file_nm=notice_20260826093955_8507.pdf",
+      "checkedAt": "2026-11-19",
+      "sourcePublicationDate": "2026-07-01",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재 대학입학처 공지의 첨부를 다운로드. 새필기와 기존필기 연결쪽의 관련본문 대조. 최종모집요강확정 의미아님.",
+      "sourceHistory": [
+        {
+          "id": "ref-f5e82d4c83c8a30ff117",
+          "title": "2028_성신여대_시행계획.pdf",
+          "file": "stored/f5e82d4c83c8a30ff117abaf6b50c73c3397cffdeee275f39fc0449197d548b4.pdf",
+          "sha256": "f5e82d4c83c8a30ff117abaf6b50c73c3397cffdeee275f39fc0449197d548b4",
+          "bytes": 487740,
+          "pageCount": 32,
+          "printedOffset": 0,
+          "college": "성신여대",
+          "kind": "대학별 2028 시행계획(공표본)",
+          "url": "https://drive.google.com/file/d/1ClcZx3oBMPVdWI986_MVsTHc4__TyZw5/view",
+          "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+        }
+      ]
+    },
+    "ref-5027fd6f74e299f09689": {
+      "id": "ref-5027fd6f74e299f09689",
+      "title": "2028_한양대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/hanyang-2028-current.pdf",
+      "sha256": "39610c1170c208271cea559496e124b220bf589eb57d916cb7538c60c1f51030",
+      "bytes": 599250,
+      "pageCount": 36,
+      "printedOffset": 0,
+      "college": "한양대",
+      "kind": "대학 현재 공식 2028 전형계획",
+      "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=20977",
+      "via": "공식 현재 첨부 직접 다운로드. 36쪽 전수 텍스트 대조: PDF32 특성화고 자격 참조번호만 수정, 나머지35쪽 동일.",
+      "officialPDFURL": "https://go.hanyang.ac.kr/file/download.do?menu=boardfile&file_no=3471",
+      "checkedAt": "2026-11-19",
+      "sourceHistory": [
+        {
+          "file": "stored/5027fd6f74e299f096892a56aa98775cfb89472aa0be5491559f4808f0fd1221.pdf",
+          "sha256": "5027fd6f74e299f096892a56aa98775cfb89472aa0be5491559f4808f0fd1221",
+          "bytes": 612756,
+          "url": "https://drive.google.com/file/d/1-VcrCJxpnk_gEyueY4BZQuuGnpZKg5pF/view",
+          "kind": "대학별 2028 시행계획(공표본)",
+          "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+        }
+      ]
+    },
+    "ref-2ba88cc1a50fa90583b5": {
+      "id": "ref-2ba88cc1a50fa90583b5",
+      "title": "2028_을지대_시행계획.pdf",
+      "file": "stored/2ba88cc1a50fa90583b5690a0bef70e2945c2df66e93e6688eacd806e4f8bc63.pdf",
+      "sha256": "2ba88cc1a50fa90583b5690a0bef70e2945c2df66e93e6688eacd806e4f8bc63",
+      "bytes": 407816,
+      "pageCount": 34,
+      "printedOffset": 0,
+      "college": "을지대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/18H6ljm2E1oM9hZ8PYT9X3_czSaM8ER4D/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-3c9ded160ad82b6110d1": {
+      "id": "ref-3c9ded160ad82b6110d1",
+      "title": "2028_단국대(천안)·단국대_시행계획.pdf",
+      "file": "stored/3c9ded160ad82b6110d15812015a9e2fb9a30d416e50a42232ac092d2be6e140.pdf",
+      "sha256": "3c9ded160ad82b6110d15812015a9e2fb9a30d416e50a42232ac092d2be6e140",
+      "bytes": 547235,
+      "pageCount": 39,
+      "printedOffset": 0,
+      "college": "단국대(천안)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://ipsi.dankook.ac.kr/cheonan/main.html",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-4161400373b34e636d01": {
+      "id": "ref-4161400373b34e636d01",
+      "title": "2028_연세대(미래)_시행계획.pdf",
+      "file": "stored/4161400373b34e636d015deb2a3a1d585c23c9034771d5da156562b0e6dd0aa4.pdf",
+      "sha256": "4161400373b34e636d015deb2a3a1d585c23c9034771d5da156562b0e6dd0aa4",
+      "bytes": 480251,
+      "pageCount": 40,
+      "printedOffset": 0,
+      "college": "연세대(미래)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1BGt0S5tR_ONzDNuRw9i1woTXXxzjyqew/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-910ef1c3a51a1e9ee211": {
+      "id": "ref-910ef1c3a51a1e9ee211",
+      "title": "2028_한세대_시행계획.pdf",
+      "file": "stored/910ef1c3a51a1e9ee211076172987a5bdaeb3ea4f52d47b4611ff357a1dd135e.pdf",
+      "sha256": "910ef1c3a51a1e9ee211076172987a5bdaeb3ea4f52d47b4611ff357a1dd135e",
+      "bytes": 256930,
+      "pageCount": 17,
+      "printedOffset": 0,
+      "college": "한세대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1nADKdOmYQp6sOHmLeXmH08Om0YwFdvQH/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-ab67624b5c9a052e3d09": {
+      "id": "ref-ab67624b5c9a052e3d09",
+      "title": "2028_서울대_시행계획.pdf",
+      "file": "stored/ab67624b5c9a052e3d092246d5572f84e7ca32b0553a960363cef8602b491291.pdf",
+      "sha256": "ab67624b5c9a052e3d092246d5572f84e7ca32b0553a960363cef8602b491291",
+      "bytes": 757755,
+      "pageCount": 42,
+      "printedOffset": 0,
+      "college": "서울대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1ugSfJASZwk_9aHSMXWmGQ_h96m-0DDAq/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-853c2505ae858d196b72": {
+      "id": "ref-853c2505ae858d196b72",
+      "title": "2028_전북대_시행계획.pdf",
+      "file": "stored/853c2505ae858d196b727bfc092b9ebc01db4eb07baeec539907724f534fe0f7.pdf",
+      "sha256": "853c2505ae858d196b727bfc092b9ebc01db4eb07baeec539907724f534fe0f7",
+      "bytes": 2302689,
+      "pageCount": 60,
+      "printedOffset": 0,
+      "college": "전북대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1ab7t-T8Y9ZbC6Qrl3V1t4XrxwQPhqPaB/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-198ad59e6412c58910d8": {
+      "id": "ref-198ad59e6412c58910d8",
+      "title": "2028_경북대_시행계획.pdf",
+      "file": "stored/198ad59e6412c58910d808c0f0298c9b19f0d751a6e25c410acee6dade251dfd.pdf",
+      "sha256": "198ad59e6412c58910d808c0f0298c9b19f0d751a6e25c410acee6dade251dfd",
+      "bytes": 610578,
+      "pageCount": 50,
+      "printedOffset": 0,
+      "college": "경북대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1LtFP8IG4RFV_-Gwad_fm2VpVHDxRcHKu/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-a16b5dd0b3ef6fda93df": {
+      "id": "ref-a16b5dd0b3ef6fda93df",
+      "title": "2028_차의과학대_시행계획.pdf",
+      "file": "stored/a16b5dd0b3ef6fda93df937361260a7c53d5d056b89881f9678fa98d75ad5e60.pdf",
+      "sha256": "a16b5dd0b3ef6fda93df937361260a7c53d5d056b89881f9678fa98d75ad5e60",
+      "bytes": 224076,
+      "pageCount": 16,
+      "printedOffset": 0,
+      "college": "차의과학대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.cha.ac.kr/",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-bf52638e1783912cb7eb": {
+      "id": "ref-bf52638e1783912cb7eb",
+      "title": "2028_이화여대_시행계획.pdf",
+      "file": "stored/bf52638e1783912cb7eb7e130a425177d725ebd6fc86eee124635ed542fb955a.pdf",
+      "sha256": "bf52638e1783912cb7eb7e130a425177d725ebd6fc86eee124635ed542fb955a",
+      "bytes": 4903175,
+      "pageCount": 23,
+      "printedOffset": 0,
+      "college": "이화여대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.ewha.ac.kr/admission/html/main/intro.asp",
+      "via": "경기도교육청 2028 검색기 · 이미지 원문 표지 확인 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-796848a4d1eba2c6ee79": {
+      "id": "ref-796848a4d1eba2c6ee79",
+      "title": "2028_한국기술교대_시행계획.pdf",
+      "file": "stored/796848a4d1eba2c6ee79f750a9d1c985476f9034c04a605f9f1d2493846fb5b5.pdf",
+      "sha256": "796848a4d1eba2c6ee79f750a9d1c985476f9034c04a605f9f1d2493846fb5b5",
+      "bytes": 532751,
+      "pageCount": 16,
+      "printedOffset": 0,
+      "college": "한국기술교대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1C5FnZRBE136SBY4_GmcdICJkFPHr2811/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-d5a7d04ce7f52944132c": {
+      "id": "ref-d5a7d04ce7f52944132c",
+      "title": "2028_신한대_시행계획.pdf",
+      "file": "stored/d5a7d04ce7f52944132c207a2e4e5f859c61afa4daa8133522ff5242184fc165.pdf",
+      "sha256": "d5a7d04ce7f52944132c207a2e4e5f859c61afa4daa8133522ff5242184fc165",
+      "bytes": 329886,
+      "pageCount": 24,
+      "printedOffset": 0,
+      "college": "신한대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1bv3PgonQ38bDNJVA9hjCQklYfvBIQc3Z/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-223953687faad5b77a37": {
+      "id": "ref-223953687faad5b77a37",
+      "title": "2028_성균관대_시행계획.pdf",
+      "file": "stored/223953687faad5b77a370b0c2cc215c3a8595e0e4ed02bb223e1df1c1d14cb6f.pdf",
+      "sha256": "223953687faad5b77a370b0c2cc215c3a8595e0e4ed02bb223e1df1c1d14cb6f",
+      "bytes": 4161579,
+      "pageCount": 51,
+      "printedOffset": 0,
+      "college": "성균관대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/14qiAYEqdo9vkltJtkQTQvKu5GTpU0usN/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "checkedAt": "2026-11-19",
+      "officialCrossCheckScope": "보관 대학공식2028계획 본문 대조. 현재 입학처503/시간초과로 최신첨부동일해시는 미확인."
+    },
+    "ref-09296fcfda6c282215e4": {
+      "id": "ref-09296fcfda6c282215e4",
+      "title": "2028_인하대_시행계획.pdf",
+      "file": "stored/09296fcfda6c282215e43cf69973d9346d78e6aeb5dbeba2843d26ee700de18a.pdf",
+      "sha256": "09296fcfda6c282215e43cf69973d9346d78e6aeb5dbeba2843d26ee700de18a",
+      "bytes": 477223,
+      "pageCount": 38,
+      "printedOffset": 0,
+      "college": "인하대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1ttVw7B3ZGKnfGrIdmHW6fBTjOAGNnpJX/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-55301aa1f158602b78f2": {
+      "id": "ref-55301aa1f158602b78f2",
+      "title": "2028_동국대_시행계획.pdf",
+      "file": "stored/55301aa1f158602b78f2570c9501cb09ad431148fa1184f84d006f356695c59e.pdf",
+      "sha256": "55301aa1f158602b78f2570c9501cb09ad431148fa1184f84d006f356695c59e",
+      "bytes": 10253778,
+      "pageCount": 46,
+      "printedOffset": 0,
+      "college": "동국대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1XLkna1DZ5NmFEH8wagMu_uxbnVwrTndx/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-edbf87912e4fbbfd02be": {
+      "id": "ref-edbf87912e4fbbfd02be",
+      "title": "2028_인천대_시행계획.pdf",
+      "file": "stored/edbf87912e4fbbfd02be590990e122cd00961694442fdecccd1957cb11256ba3.pdf",
+      "sha256": "edbf87912e4fbbfd02be590990e122cd00961694442fdecccd1957cb11256ba3",
+      "bytes": 660896,
+      "pageCount": 38,
+      "printedOffset": 0,
+      "college": "인천대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1A6qeMaezuC7GjrfGfKdDEwgwW5sbEdEU/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-0a318ada560d497056c2": {
+      "id": "ref-0a318ada560d497056c2",
+      "title": "2028_한경국립대_시행계획.pdf",
+      "file": "stored/0a318ada560d497056c28f0ef3def6cbe969ec42f46670df32001c58c3b311cc.pdf",
+      "sha256": "0a318ada560d497056c28f0ef3def6cbe969ec42f46670df32001c58c3b311cc",
+      "bytes": 452085,
+      "pageCount": 12,
+      "printedOffset": 0,
+      "college": "한경국립대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://ipsi.hknu.ac.kr/",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-a4f311dcfe2ff0bbbcdb": {
+      "id": "ref-a4f311dcfe2ff0bbbcdb",
+      "title": "2028_상명대_시행계획.pdf",
+      "file": "stored/a4f311dcfe2ff0bbbcdb15f9420364e1503458cd7b0fb2f17e682c0021b86236.pdf",
+      "sha256": "a4f311dcfe2ff0bbbcdb15f9420364e1503458cd7b0fb2f17e682c0021b86236",
+      "bytes": 422514,
+      "pageCount": 38,
+      "printedOffset": 0,
+      "college": "상명대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.smu.ac.kr/_seoul/main.html",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-c40fbc02116c1f4dc0ea": {
+      "id": "ref-c40fbc02116c1f4dc0ea",
+      "title": "2028_화성의과학대_시행계획.pdf",
+      "file": "stored/c40fbc02116c1f4dc0eae9ca7cf85e2e2cd11ba708a28e746422e60bc86b1075.pdf",
+      "sha256": "c40fbc02116c1f4dc0eae9ca7cf85e2e2cd11ba708a28e746422e60bc86b1075",
+      "bytes": 108830,
+      "pageCount": 10,
+      "printedOffset": 0,
+      "college": "화성의과학대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1qbSHEuKBvPEs3CkqPWzYFJRD7vKp1v8q/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-6f905002e391b2076f46": {
+      "id": "ref-6f905002e391b2076f46",
+      "title": "2028_중부대(고양)_시행계획.pdf",
+      "file": "stored/6f905002e391b2076f46ee5cf74fceea170e9e77a3ba7ade8809545efa110096.pdf",
+      "sha256": "6f905002e391b2076f46ee5cf74fceea170e9e77a3ba7ade8809545efa110096",
+      "bytes": 231143,
+      "pageCount": 17,
+      "printedOffset": 0,
+      "college": "중부대(고양)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://www.joongbu.ac.kr/index.es?sid=a6",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-557f6a06f281cd20ab24": {
+      "id": "ref-557f6a06f281cd20ab24",
+      "title": "2028_중앙대_시행계획.pdf",
+      "file": "자료/참고자료/현행공식/중앙대_2028_시행계획_20261119확인.pdf",
+      "sha256": "35c125a6889ae50b1a9f87cef50b7e08b3618f2e7e4457fa41e2e58d934bc452",
+      "bytes": 2304578,
+      "pageCount": 49,
+      "printedOffset": 0,
+      "college": "중앙대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.cau.ac.kr/detail.do?board_seq=3310&categoryid=65&menuurl=n5/P1yX8Zyh/vtvla1KeyA%3D%3D&pageNo=1",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://admission.cau.ac.kr/file/download.do?ofn=%EC%A4%91%EC%95%99%EB%8C%80%ED%95%99%EA%B5%90_2028%ED%95%99%EB%85%84%EB%8F%84+%EC%9E%85%ED%95%99%EC%A0%84%ED%98%95+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D.pdf&sfn=20260818022402832_47171d4916a141a5a426c247d13ab456.pdf",
+      "checkedAt": "2026-11-19",
+      "sourcePublicationDate": "2026-07-13",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재 대학입학처 공지의 첨부를 다운로드. 새필기와 기존필기 연결쪽의 관련본문 대조. 최종모집요강확정 의미아님.",
+      "sourceHistory": [
+        {
+          "id": "ref-557f6a06f281cd20ab24",
+          "title": "2028_중앙대_시행계획.pdf",
+          "file": "stored/557f6a06f281cd20ab243aefad4904f1698e8685793b090703888118f3f0e83e.pdf",
+          "sha256": "557f6a06f281cd20ab243aefad4904f1698e8685793b090703888118f3f0e83e",
+          "bytes": 2314028,
+          "pageCount": 49,
+          "printedOffset": 0,
+          "college": "중앙대",
+          "kind": "대학별 2028 시행계획(공표본)",
+          "url": "https://drive.google.com/file/d/18spk52grLxUYzzU-gdWwQVzP6epH9gGN/view",
+          "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+        }
+      ]
+    },
+    "ref-76ed412d29f3cabac10d": {
+      "id": "ref-76ed412d29f3cabac10d",
+      "title": "2028_한신대_시행계획.pdf",
+      "file": "stored/76ed412d29f3cabac10d4029a179c8bc2f328404e85b44e6f3599658ae0f7197.pdf",
+      "sha256": "76ed412d29f3cabac10d4029a179c8bc2f328404e85b44e6f3599658ae0f7197",
+      "bytes": 280992,
+      "pageCount": 16,
+      "printedOffset": 0,
+      "college": "한신대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1_TQ6N5sYwOfVw3C16of5W7DRhamZpGjz/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-2d76d33b7f5e86f50a94": {
+      "id": "ref-2d76d33b7f5e86f50a94",
+      "title": "2028_아주대_시행계획.pdf",
+      "file": "stored/2d76d33b7f5e86f50a94390b9c27053903293fb4e19a5075ca48d2219ee8edcb.pdf",
+      "sha256": "2d76d33b7f5e86f50a94390b9c27053903293fb4e19a5075ca48d2219ee8edcb",
+      "bytes": 367086,
+      "pageCount": 17,
+      "printedOffset": 0,
+      "college": "아주대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1GkZJGqlkHgVLdYRnkqcATr_V4n22rg0w/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-4c5b9d5aca19e37b4f42": {
+      "id": "ref-4c5b9d5aca19e37b4f42",
+      "title": "2028_강남대_시행계획.pdf",
+      "file": "stored/4c5b9d5aca19e37b4f42d96fa60682d8faf8825853210340ce79a3ffdb3f60fb.pdf",
+      "sha256": "4c5b9d5aca19e37b4f42d96fa60682d8faf8825853210340ce79a3ffdb3f60fb",
+      "bytes": 416554,
+      "pageCount": 21,
+      "printedOffset": 0,
+      "college": "강남대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1nxcmZjOJUNB0PPxnVa2vo1rAQyYPJKqC/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-974546be85c65c0ff4ec": {
+      "id": "ref-974546be85c65c0ff4ec",
+      "title": "2028_한국공학대_시행계획.pdf",
+      "file": "stored/974546be85c65c0ff4ec2d2e358146a99aa5f8fbc784bad4e48873149cf88e06.pdf",
+      "sha256": "974546be85c65c0ff4ec2d2e358146a99aa5f8fbc784bad4e48873149cf88e06",
+      "bytes": 250006,
+      "pageCount": 18,
+      "printedOffset": 0,
+      "college": "한국공학대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1qWeYI4wzIOcvQ3bVK4xTnG3PE0-nVPwY/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-7210be34d4f9688bea21": {
+      "id": "ref-7210be34d4f9688bea21",
+      "title": "2028_한국외국어대_시행계획.pdf",
+      "file": "stored/7210be34d4f9688bea219bba8313c06ba0b55353fbea3dfca98201d36c37c067.pdf",
+      "sha256": "7210be34d4f9688bea219bba8313c06ba0b55353fbea3dfca98201d36c37c067",
+      "bytes": 652311,
+      "pageCount": 23,
+      "printedOffset": 0,
+      "college": "한국외국어대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://adms.hufs.ac.kr/index.do",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-93b0a9cbf35ac345567c": {
+      "id": "ref-93b0a9cbf35ac345567c",
+      "title": "2028_경상국립대_시행계획.pdf",
+      "file": "stored/93b0a9cbf35ac345567c2ae99c280538d739c4cc9e0762cfcb3f60dd1a9386d2.pdf",
+      "sha256": "93b0a9cbf35ac345567c2ae99c280538d739c4cc9e0762cfcb3f60dd1a9386d2",
+      "bytes": 402585,
+      "pageCount": 23,
+      "printedOffset": 0,
+      "college": "경상국립대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/10EHYg3Yt7TAe2TXqNZeOkD8M4G3YHu1v/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-7265898d3fd5709a7066": {
+      "id": "ref-7265898d3fd5709a7066",
+      "title": "2028_성결대_시행계획.pdf",
+      "file": "stored/7265898d3fd5709a7066ad98bcd0f36041e71e41dc52030152c075dd3d94ac8d.pdf",
+      "sha256": "7265898d3fd5709a7066ad98bcd0f36041e71e41dc52030152c075dd3d94ac8d",
+      "bytes": 232405,
+      "pageCount": 10,
+      "printedOffset": 0,
+      "college": "성결대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1DWCL_tuzY6a759nLNakmxVP-zdfp13-V/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-d07e9345da9eef4a115d": {
+      "id": "ref-d07e9345da9eef4a115d",
+      "title": "2028_협성대_시행계획.pdf",
+      "file": "stored/d07e9345da9eef4a115d6f8a9632387ea428baa313ef2696aeab316fff69117e.pdf",
+      "sha256": "d07e9345da9eef4a115d6f8a9632387ea428baa313ef2696aeab316fff69117e",
+      "bytes": 323584,
+      "pageCount": 21,
+      "printedOffset": 0,
+      "college": "협성대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/16RD6rHrdAiXaVPz5S3OgTh044qg6bpTv/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-7711d4b9f1ba379b60cf": {
+      "id": "ref-7711d4b9f1ba379b60cf",
+      "title": "2028_상명대(천안)_시행계획.pdf",
+      "file": "stored/7711d4b9f1ba379b60cfb4dc0798aefd13b3f45418c2f9c6d63cc4a07290e4dc.pdf",
+      "sha256": "7711d4b9f1ba379b60cfb4dc0798aefd13b3f45418c2f9c6d63cc4a07290e4dc",
+      "bytes": 393387,
+      "pageCount": 34,
+      "printedOffset": 0,
+      "college": "상명대(천안)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1vzQ8Y-insErtJzH8X3cc9GENplA9eaex/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-208d95307486408f925c": {
+      "id": "ref-208d95307486408f925c",
+      "title": "2028_평택대_시행계획.pdf",
+      "file": "stored/208d95307486408f925cbe6485193b84a7ecca22709d4a1d99dd43f92d30a25c.pdf",
+      "sha256": "208d95307486408f925cbe6485193b84a7ecca22709d4a1d99dd43f92d30a25c",
+      "bytes": 984601,
+      "pageCount": 28,
+      "printedOffset": 0,
+      "college": "평택대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1fs4To5oVJ-iDiBX8NijFRO5GZ_cMkQkU/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-a5293dff14cc4f208281": {
+      "id": "ref-a5293dff14cc4f208281",
+      "title": "2028_숙명여대_시행계획.pdf",
+      "file": "stored/a5293dff14cc4f208281665ef5a17e27c1dcd5dabd9f7788029df4d2b0b30547.pdf",
+      "sha256": "a5293dff14cc4f208281665ef5a17e27c1dcd5dabd9f7788029df4d2b0b30547",
+      "bytes": 497453,
+      "pageCount": 19,
+      "printedOffset": 0,
+      "college": "숙명여대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1e6pv7XEyqDr6GYAcMZKwI1dEIXLqQIAr/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-0c01be24ecb2f7c73c6a": {
+      "id": "ref-0c01be24ecb2f7c73c6a",
+      "title": "2028_한국교통대_시행계획.pdf",
+      "file": "stored/0c01be24ecb2f7c73c6a008740d1b7da56e684a090d8fa0b21282792d1995d71.pdf",
+      "sha256": "0c01be24ecb2f7c73c6a008740d1b7da56e684a090d8fa0b21282792d1995d71",
+      "bytes": 329700,
+      "pageCount": 33,
+      "printedOffset": 0,
+      "college": "한국교통대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://www.ut.ac.kr/ipsi/index.do",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-cb00b68f2ef4023e6389": {
+      "id": "ref-cb00b68f2ef4023e6389",
+      "title": "2028_수원대_시행계획.pdf",
+      "file": "stored/cb00b68f2ef4023e6389e5e341640127c54090344b9f2b2fef868398d5edcfe3.pdf",
+      "sha256": "cb00b68f2ef4023e6389e5e341640127c54090344b9f2b2fef868398d5edcfe3",
+      "bytes": 315177,
+      "pageCount": 19,
+      "printedOffset": 0,
+      "college": "수원대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1Ykmyon5E667tYwHhaZxB0vQCivPnClDR/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-8250178cbcd02760fda6": {
+      "id": "ref-8250178cbcd02760fda6",
+      "title": "2028_한국교원대_시행계획.pdf",
+      "file": "stored/8250178cbcd02760fda6c657b2773b518b60202b877354a3c55a22d9f8a4e1fd.pdf",
+      "sha256": "8250178cbcd02760fda6c657b2773b518b60202b877354a3c55a22d9f8a4e1fd",
+      "bytes": 627724,
+      "pageCount": 24,
+      "printedOffset": 0,
+      "college": "한국교원대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1GYeHX9Ym0q_grsWAlm3eBE1QT5Qfcb_P/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-0050ed6854633899e753": {
+      "id": "ref-0050ed6854633899e753",
+      "title": "2028_성공회대_시행계획.pdf",
+      "file": "stored/0050ed6854633899e753685c4943be56b62d6a378797cac27321a5e7406f61b4.pdf",
+      "sha256": "0050ed6854633899e753685c4943be56b62d6a378797cac27321a5e7406f61b4",
+      "bytes": 185421,
+      "pageCount": 13,
+      "printedOffset": 0,
+      "college": "성공회대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1W7Oxd9AhrDwCKiw_7UGUkfQqTeFTZaMy/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-656ab6e83bf761102238": {
+      "id": "ref-656ab6e83bf761102238",
+      "title": "2028_총신대_시행계획.pdf",
+      "file": "stored/656ab6e83bf761102238ff1c54bcb6f7fe0333478a4ce39462dcf090c4afbbb4.pdf",
+      "sha256": "656ab6e83bf761102238ff1c54bcb6f7fe0333478a4ce39462dcf090c4afbbb4",
+      "bytes": 1999728,
+      "pageCount": 12,
+      "printedOffset": 0,
+      "college": "총신대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1ZLWSD5tddsRPKHH5chVfBo16yyvNAM9N/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-83024c8a1ab220e76d24": {
+      "id": "ref-83024c8a1ab220e76d24",
+      "title": "2028_서울과학기술대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/official-current-seoultech.pdf",
+      "sha256": "2864d55b7e955d934141fc9c0a12e5e9dfe37df7be691f3331c8ef4ba363638d",
+      "bytes": 860080,
+      "pageCount": 19,
+      "printedOffset": 0,
+      "college": "서울과학기술대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.seoultech.ac.kr/cms/FR_BBS_CON/BoardView.do?MENU_ID=380&CONTENTS_NO=7&SITE_NO=2&BOARD_SEQ=3&BBS_SEQ=512",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "checkedAt": "2026-11-17"
+    },
+    "ref-1c9b4fdcfd100001e47b": {
+      "id": "ref-1c9b4fdcfd100001e47b",
+      "title": "2028_덕성여대_시행계획.pdf",
+      "file": "stored/1c9b4fdcfd100001e47b2d369fd979dac8373c2e692c3ac730245a81b7043473.pdf",
+      "sha256": "1c9b4fdcfd100001e47b2d369fd979dac8373c2e692c3ac730245a81b7043473",
+      "bytes": 1959358,
+      "pageCount": 23,
+      "printedOffset": 0,
+      "college": "덕성여대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1C_aVKWbtZ4HckUIB0IryYoJZd3JUrkJW/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-dfe30f1df3516cbd06f4": {
+      "id": "ref-dfe30f1df3516cbd06f4",
+      "title": "2028_고려대(세종)_시행계획.pdf",
+      "file": "stored/dfe30f1df3516cbd06f4a46457cc557fbc081df5347ac46c500c7dab8ebe846d.pdf",
+      "sha256": "dfe30f1df3516cbd06f4a46457cc557fbc081df5347ac46c500c7dab8ebe846d",
+      "bytes": 211209,
+      "pageCount": 31,
+      "printedOffset": 0,
+      "college": "고려대(세종)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1GKFmJrukkPF4ALpb9W2T6w7RfUltvmgK/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-1c06280def9ffebdb6a5": {
+      "id": "ref-1c06280def9ffebdb6a5",
+      "title": "2028_전남대_시행계획.pdf",
+      "file": "stored/1c06280def9ffebdb6a54d96c7160cb86100879b35acec6a7f291f4eb2ea7f37.pdf",
+      "sha256": "1c06280def9ffebdb6a54d96c7160cb86100879b35acec6a7f291f4eb2ea7f37",
+      "bytes": 477100,
+      "pageCount": 33,
+      "printedOffset": 0,
+      "college": "전남대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1bmnjFljmLK8sTdn2rouvtviZXnCdvbxN/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-f8d6a2eaf6d2b6cc8292": {
+      "id": "ref-f8d6a2eaf6d2b6cc8292",
+      "title": "2028_홍익대(세종)·홍익대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/ref-f8d6a2eaf6d2b6cc8292-20261118.pdf",
+      "sha256": "f0208492d100c9dbadb642a6424133a2232fcd1c718b58da47ac3593103d17f2",
+      "bytes": 820610,
+      "pageCount": 54,
+      "printedOffset": 0,
+      "college": "홍익대(세종)",
+      "kind": "대학 공식 2028 시행계획 · 2026.7.9 수정본",
+      "url": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?articleNo=151353&mode=view",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://www.hongik.ac.kr/kr/admission/notice-admission.do?mode=download&articleNo=151353&attachNo=90076",
+      "checkedAt": "2026-11-18",
+      "currentOfficialAttachmentConfirmed": true,
+      "applicableYear": 2028
+    },
+    "ref-c87ff76a9c3a29547af7": {
+      "id": "ref-c87ff76a9c3a29547af7",
+      "title": "2028_한국항공대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/kau-2028-current.pdf",
+      "sha256": "5863275b6ffb77480588890daf53c315e0edea0437ec4635f1aa0f05225639e5",
+      "bytes": 348697,
+      "pageCount": 27,
+      "printedOffset": 0,
+      "college": "한국항공대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://ibhak.kau.ac.kr/admission/html/guide/noticeView.asp?p_board_idx=6125",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://ibhak.kau.ac.kr/common/downLoadProc.asp?strFileName=2028%C7%D0%B3%E2%B5%B5%20%B4%EB%C7%D0%C0%D4%C7%D0%C0%FC%C7%FC%BD%C3%C7%E0%B0%E8%C8%B9&strRealFileName=20260602093814001&strPath1=BBS0004&strPath2=&strExt=pdf",
+      "checkedAt": "2026-11-17",
+      "versionEvidence": "현재 공식 공지6125의 첨부파일 직접 확보. 보관본과 PDF4·9·10·11 다름. 유형Ⅰ·학교장추천 사과융합선택 최대3과목 가산·환산표 삭제, 유형Ⅱ 진로선택가산 유지. PDF13·20 동일."
+    },
+    "ref-790390ff2acb7c9fe9b5": {
+      "id": "ref-790390ff2acb7c9fe9b5",
+      "title": "2028_광운대_시행계획.pdf",
+      "file": "stored/790390ff2acb7c9fe9b55a812ec41794345c70a8115f33ccf95d236805f2c180.pdf",
+      "sha256": "790390ff2acb7c9fe9b55a812ec41794345c70a8115f33ccf95d236805f2c180",
+      "bytes": 544199,
+      "pageCount": 20,
+      "printedOffset": 0,
+      "college": "광운대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1Dx38RrfHA3wtFaZMfLq46iz6j42_oaY4/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-ef24526626be4e0f1efe": {
+      "id": "ref-ef24526626be4e0f1efe",
+      "title": "2028_삼육대_시행계획.pdf",
+      "file": "stored/ef24526626be4e0f1efe734a068cc59a57524cb2ebb3e5e1a86809a452fa70a0.pdf",
+      "sha256": "ef24526626be4e0f1efe734a068cc59a57524cb2ebb3e5e1a86809a452fa70a0",
+      "bytes": 398513,
+      "pageCount": 21,
+      "printedOffset": 0,
+      "college": "삼육대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1w4JAVOXKJCH_RNU5pxUrpoudZ877e0l-/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-67aedcfe8ff7b1640cfa": {
+      "id": "ref-67aedcfe8ff7b1640cfa",
+      "title": "2028_세종대_시행계획.pdf",
+      "file": "stored/67aedcfe8ff7b1640cfa176e5c1777c7e00f1b62347fdb3d25178ee2a1bec2a3.pdf",
+      "sha256": "67aedcfe8ff7b1640cfa176e5c1777c7e00f1b62347fdb3d25178ee2a1bec2a3",
+      "bytes": 512163,
+      "pageCount": 27,
+      "printedOffset": 0,
+      "college": "세종대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/12psaLS01NjE2GYElgheS-xSXs8qOpFXL/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-cf7f3f255274a2ad0f75": {
+      "id": "ref-cf7f3f255274a2ad0f75",
+      "title": "2028_명지대_시행계획.pdf",
+      "file": "자료/참고자료/현행공식/명지대_2028_시행계획_20261119확인.pdf",
+      "sha256": "17b60e15f6e78fd377f6a0c3204e1eb8767e45846c0b52335aff04b7e90fee85",
+      "bytes": 415059,
+      "pageCount": 43,
+      "printedOffset": 0,
+      "college": "명지대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://iphak.mju.ac.kr/pages/?b=B_1_1&bn=30093&m=read&p=9",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://iphak.mju.ac.kr/_common/new_download_file.php?file_no=10511&menu=boardfile",
+      "checkedAt": "2026-11-19",
+      "sourcePublicationDate": "2026-06-12",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재 대학입학처 공지의 첨부를 다운로드. 새필기와 기존필기 연결쪽의 관련본문 대조. 최종모집요강확정 의미아님.",
+      "sourceHistory": [
+        {
+          "id": "ref-cf7f3f255274a2ad0f75",
+          "title": "2028_명지대_시행계획.pdf",
+          "file": "stored/cf7f3f255274a2ad0f7592a9dd890d26b1aeb98d2c5173f7d6ed018b274a0653.pdf",
+          "sha256": "cf7f3f255274a2ad0f7592a9dd890d26b1aeb98d2c5173f7d6ed018b274a0653",
+          "bytes": 414078,
+          "pageCount": 43,
+          "printedOffset": 0,
+          "college": "명지대",
+          "kind": "대학별 2028 시행계획(공표본)",
+          "url": "https://drive.google.com/file/d/1v5aMJhsbdg0dhwDHWqeXtQ42AqxRo8cB/view",
+          "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+        }
+      ]
+    },
+    "ref-17ab8a33c564b3f8433f": {
+      "id": "ref-17ab8a33c564b3f8433f",
+      "title": "2028_용인대_시행계획.pdf",
+      "file": "stored/17ab8a33c564b3f8433faee783bd0d29b5c2ac20d24b6efd813b3fd141db6dd1.pdf",
+      "sha256": "17ab8a33c564b3f8433faee783bd0d29b5c2ac20d24b6efd813b3fd141db6dd1",
+      "bytes": 406396,
+      "pageCount": 22,
+      "printedOffset": 0,
+      "college": "용인대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/16_zjWLH122DBjYjMpZQMpZQoG3p6hbgV/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-ce286628d9f231b42c17": {
+      "id": "ref-ce286628d9f231b42c17",
+      "title": "2028_제주대_시행계획.pdf",
+      "file": "stored/ce286628d9f231b42c1703cf9ff28675d7a413854b00f03ed6ea68aef5c26bdf.pdf",
+      "sha256": "ce286628d9f231b42c1703cf9ff28675d7a413854b00f03ed6ea68aef5c26bdf",
+      "bytes": 1507004,
+      "pageCount": 58,
+      "printedOffset": 0,
+      "college": "제주대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/19ggKWIGzJnJrfS3JOAZjDTBu-kxSD-Fx/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-ad4ca65e4a9a32d5112d": {
+      "id": "ref-ad4ca65e4a9a32d5112d",
+      "title": "2028_국민대_시행계획.pdf",
+      "file": "stored/ad4ca65e4a9a32d5112d7328e424217d614a69c18b8cb708723745ae98c0d1df.pdf",
+      "sha256": "ad4ca65e4a9a32d5112d7328e424217d614a69c18b8cb708723745ae98c0d1df",
+      "bytes": 2323709,
+      "pageCount": 59,
+      "printedOffset": 0,
+      "college": "국민대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1xmeGJIja2PdVpJcTFy1L5AToMO_vlaST/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-a7e2b050f9fd48196338": {
+      "id": "ref-a7e2b050f9fd48196338",
+      "title": "2028_안양대_시행계획.pdf",
+      "file": "stored/a7e2b050f9fd4819633804291c14ade6ee0d1e11a8781a28a30d709d6b0eecb1.pdf",
+      "sha256": "a7e2b050f9fd4819633804291c14ade6ee0d1e11a8781a28a30d709d6b0eecb1",
+      "bytes": 264251,
+      "pageCount": 17,
+      "printedOffset": 0,
+      "college": "안양대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/19wX_5eVXn9RKbZSs3vzMnig9A9YDjNY3/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-4c4c4ba969820cd2204d": {
+      "id": "ref-4c4c4ba969820cd2204d",
+      "title": "2028_가톨릭대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/ref-4c4c4ba969820cd2204d-20261118.pdf",
+      "sha256": "0165da37be523c0fc906ec3266bab6a7eeb15b5a2ece6433e26aca3f0a0afef0",
+      "bytes": 434726,
+      "pageCount": 37,
+      "printedOffset": 0,
+      "college": "가톨릭대",
+      "kind": "대학 공식 2028 시행계획 · 2026.5.28 수정본",
+      "url": "https://ipsi.catholic.ac.kr/detail.do?menuurl=k%2BqZC0HTrql005wmLhNoXA%3D%3D&board_seq=37495&pageNo=1&categoryid=&userpwd=",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://ipsi.catholic.ac.kr/file/download.do?sfn=20260528043239511_2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%8b%9c%ed%96%89%ea%b3%84%ed%9a%8d_%ec%b5%9c%ec%a2%85(0528).pdf&ofn=2028%ed%95%99%eb%85%84%eb%8f%84+%ea%b0%80%ed%86%a8%eb%a6%ad%eb%8c%80%ed%95%99%ea%b5%90+%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%84%ed%98%95+%ec%8b%9c%ed%96%89%ea%b3%84%ed%9a%8d_%ec%b5%9c%ec%a2%85(0528).pdf",
+      "checkedAt": "2026-11-18",
+      "currentOfficialAttachmentConfirmed": true,
+      "applicableYear": 2028
+    },
+    "ref-ac7b307a21072a45ba4a": {
+      "id": "ref-ac7b307a21072a45ba4a",
+      "title": "2028_강서대_시행계획.pdf",
+      "file": "stored/ac7b307a21072a45ba4a8c3c45628f9a7a2e6ff83e50eb9f7c8010da054ea0f9.pdf",
+      "sha256": "ac7b307a21072a45ba4a8c3c45628f9a7a2e6ff83e50eb9f7c8010da054ea0f9",
+      "bytes": 220184,
+      "pageCount": 12,
+      "printedOffset": 0,
+      "college": "강서대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1-Rsjp_D9lqndAyoiTS21aFzqxcR5KCRm/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-ed2fe2663ae34888b87d": {
+      "id": "ref-ed2fe2663ae34888b87d",
+      "title": "2028_동덕여대_시행계획.pdf",
+      "file": "stored/ed2fe2663ae34888b87d5660c01997e0f3f2cb9e7ef05343e94a1d986e240418.pdf",
+      "sha256": "ed2fe2663ae34888b87d5660c01997e0f3f2cb9e7ef05343e94a1d986e240418",
+      "bytes": 465416,
+      "pageCount": 43,
+      "printedOffset": 0,
+      "college": "동덕여대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1thtvpRUKIK97YEOMcilK9RjUsHEeuFXA/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-bcb582b70ea10d31c7cf": {
+      "id": "ref-bcb582b70ea10d31c7cf",
+      "title": "2028_경동대_시행계획.pdf",
+      "file": "stored/bcb582b70ea10d31c7cf060b7c0645620fc8000ba8c63b24bc406f4efdb74633.pdf",
+      "sha256": "bcb582b70ea10d31c7cf060b7c0645620fc8000ba8c63b24bc406f4efdb74633",
+      "bytes": 155488,
+      "pageCount": 9,
+      "printedOffset": 0,
+      "college": "경동대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1OxgfXFwgLAFSzPiEW2d3o3-yQ2Toklhn/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-68c4dc0d251f45aab1da": {
+      "id": "ref-68c4dc0d251f45aab1da",
+      "title": "2028_한국성서대_시행계획.pdf",
+      "file": "stored/68c4dc0d251f45aab1da339de3400ede9da0ad2b74f338e7c89b7ef9fbe00149.pdf",
+      "sha256": "68c4dc0d251f45aab1da339de3400ede9da0ad2b74f338e7c89b7ef9fbe00149",
+      "bytes": 140457,
+      "pageCount": 14,
+      "printedOffset": 0,
+      "college": "한국성서대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://ipsi.bible.ac.kr/",
+      "via": "경기도교육청 2028 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-d9ceb3f728b329685c85": {
+      "id": "ref-d9ceb3f728b329685c85",
+      "title": "2028_서경대_시행계획.pdf",
+      "file": "자료/참고자료/현행공식/서경대_2028_시행계획_20261119확인.pdf",
+      "sha256": "b704496ffefddbb01927324e430f23b63bbe63e9d2b05a25c125dff4908748a6",
+      "bytes": 1404923,
+      "pageCount": 25,
+      "printedOffset": 0,
+      "college": "서경대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://go.skuniv.ac.kr/index.php?mid=notice&document_srl=226484",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://go.skuniv.ac.kr/index.php?module=file&act=procFileDownload&file_srl=227569&sid=b2b2023db090e61cde249fe1668a1abe",
+      "checkedAt": "2026-11-19",
+      "sourcePublicationDate": null,
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재 대학입학처 공지의 첨부를 다운로드. 새필기와 기존필기 연결쪽의 관련본문 대조. 최종모집요강확정 의미아님.",
+      "sourceHistory": [
+        {
+          "id": "ref-d9ceb3f728b329685c85",
+          "title": "2028_서경대_시행계획.pdf",
+          "file": "stored/d9ceb3f728b329685c85f321dcd76402510bd4f1ce236e477de2a62f51d9f305.pdf",
+          "sha256": "d9ceb3f728b329685c85f321dcd76402510bd4f1ce236e477de2a62f51d9f305",
+          "bytes": 1355110,
+          "pageCount": 24,
+          "printedOffset": 0,
+          "college": "서경대",
+          "kind": "대학별 2028 시행계획(공표본)",
+          "url": "https://drive.google.com/file/d/1s9kcY2536NZhSdABBRWdbIH9FYdJocj8/view",
+          "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+        }
+      ]
+    },
+    "ref-c9f875ab099af95ce35d": {
+      "id": "ref-c9f875ab099af95ce35d",
+      "title": "2028_충남대_시행계획.pdf",
+      "file": "stored/c9f875ab099af95ce35d0ae92516b021b5d88948e2d6d818304307c256f390e7.pdf",
+      "sha256": "c9f875ab099af95ce35d0ae92516b021b5d88948e2d6d818304307c256f390e7",
+      "bytes": 2050537,
+      "pageCount": 39,
+      "printedOffset": 0,
+      "college": "충남대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1O1SsmCPE_946OuhsfD0hf4D_x9zN1Yxn/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-041c4c0be1154ca54a38": {
+      "id": "ref-041c4c0be1154ca54a38",
+      "title": "2028_건국대_시행계획.pdf",
+      "file": "stored/041c4c0be1154ca54a381968e5254d5cc64b3a277b10c649bdda90500471b455.pdf",
+      "sha256": "041c4c0be1154ca54a381968e5254d5cc64b3a277b10c649bdda90500471b455",
+      "bytes": 1806113,
+      "pageCount": 52,
+      "printedOffset": 0,
+      "college": "건국대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1DXiBp2yzxGiR1N76w2VHBwCyYf8Zue5t/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-0480c9489f3dd3e5b12a": {
+      "id": "ref-0480c9489f3dd3e5b12a",
+      "title": "2028_강원대_시행계획.pdf",
+      "file": "stored/0480c9489f3dd3e5b12a07d788b00a7b2fedc16904d041fda3300f5d62a6d720.pdf",
+      "sha256": "0480c9489f3dd3e5b12a07d788b00a7b2fedc16904d041fda3300f5d62a6d720",
+      "bytes": 674146,
+      "pageCount": 39,
+      "printedOffset": 0,
+      "college": "강원대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.kangwon.ac.kr/admission/main.do",
+      "via": "경기도교육청 2028 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-ad7e3377895e8b6c460f": {
+      "id": "ref-ad7e3377895e8b6c460f",
+      "title": "2028_가천대_시행계획.pdf",
+      "file": "자료/참고자료/현행공식/가천대_2028_시행계획_20261119확인.pdf",
+      "sha256": "3215059fc012b6ce391dea85c9c1d05df4a7ea99d8359cdd280b39bb92b9c2f3",
+      "bytes": 327656,
+      "pageCount": 31,
+      "printedOffset": 1,
+      "college": "가천대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.gachon.ac.kr/admission/html/counsel/noticeView.asp?BOARD_IDX=29980",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "https://admission.gachon.ac.kr/upload/BBS0004/20261019125401RX4UF4.PDF",
+      "checkedAt": "2026-11-19",
+      "sourcePublicationDate": "2026-04-30",
+      "attachmentFileTimestamp": "20261019125401",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재공식게시글첨부31쪽. 새필기14/19·기존연결6쪽 일치.23쪽재외국민추가로정시부분1쪽이동. 원보관30쪽캐시불변보존.",
+      "sourceHistory": [
+        {
+          "id": "ref-ad7e3377895e8b6c460f",
+          "title": "2028_가천대_시행계획.pdf",
+          "file": "stored/ad7e3377895e8b6c460f23f6dfcac81af0b808bb3196cd3dc19ee9b848ad290c.pdf",
+          "sha256": "ad7e3377895e8b6c460f23f6dfcac81af0b808bb3196cd3dc19ee9b848ad290c",
+          "bytes": 301929,
+          "pageCount": 30,
+          "printedOffset": 0,
+          "college": "가천대",
+          "kind": "대학별 2028 시행계획(공표본)",
+          "url": "https://drive.google.com/file/d/1BU5DJ5zqcW3OJjzuJvlj6dJ_45rXBXx6/view",
+          "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+        }
+      ]
+    },
+    "ref-b508dcbbcd2c36de2d5d": {
+      "id": "ref-b508dcbbcd2c36de2d5d",
+      "title": "2028_건국대(글로컬)_시행계획.pdf",
+      "file": "stored/b508dcbbcd2c36de2d5d4189b5ca31957dcfb5229cebe5a2ad4875c3bc3aa0d5.pdf",
+      "sha256": "b508dcbbcd2c36de2d5d4189b5ca31957dcfb5229cebe5a2ad4875c3bc3aa0d5",
+      "bytes": 1364590,
+      "pageCount": 47,
+      "printedOffset": 0,
+      "college": "건국대(글로컬)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://enter.kku.ac.kr/intro/",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-94da7fa5b7d5c2c6c62f": {
+      "id": "ref-94da7fa5b7d5c2c6c62f",
+      "title": "2028_동양대(동두천)_시행계획.pdf",
+      "file": "stored/94da7fa5b7d5c2c6c62f7ad0c85ed6c4c91fb32a56181ab6e3b9a92a93ef3618.pdf",
+      "sha256": "94da7fa5b7d5c2c6c62f7ad0c85ed6c4c91fb32a56181ab6e3b9a92a93ef3618",
+      "bytes": 292550,
+      "pageCount": 12,
+      "printedOffset": 0,
+      "college": "동양대(동두천)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://ipsi.dyu.ac.kr/",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-29e55edf175d029fde5f": {
+      "id": "ref-29e55edf175d029fde5f",
+      "title": "2028_충북대_시행계획.pdf",
+      "file": "stored/29e55edf175d029fde5f6dbc1379edc7a6ed92c43a4f3de8f00c26a144280b88.pdf",
+      "sha256": "29e55edf175d029fde5f6dbc1379edc7a6ed92c43a4f3de8f00c26a144280b88",
+      "bytes": 309144,
+      "pageCount": 29,
+      "printedOffset": 0,
+      "college": "충북대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1L-L7jDd3xG3MpzZIcXrVhl2YP49F0_Fn/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-aa2f4b84440ef736cf8f": {
+      "id": "ref-aa2f4b84440ef736cf8f",
+      "title": "2028_동국대(WISE)_시행계획.pdf",
+      "file": "stored/aa2f4b84440ef736cf8f65f4b069661177062cacaa6b54df8f2d872cb518eed9.pdf",
+      "sha256": "aa2f4b84440ef736cf8f65f4b069661177062cacaa6b54df8f2d872cb518eed9",
+      "bytes": 8313704,
+      "pageCount": 23,
+      "printedOffset": 0,
+      "college": "동국대(WISE)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://ipsi.dongguk.ac.kr/main",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-f9d4cfa7ab60e9cd1b90": {
+      "id": "ref-f9d4cfa7ab60e9cd1b90",
+      "title": "2028_서강대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/sogang-2028-current.pdf",
+      "sha256": "f802d637191ab01dba0d343f0c4f70eb31f20a052fa2fcb6aa61134b8814b9b4",
+      "bytes": 469688,
+      "pageCount": 34,
+      "printedOffset": 0,
+      "college": "서강대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "http://admission.sogang.ac.kr/enter/html/counsel/plan.asp",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "officialPDFURL": "http://admission.sogang.ac.kr/upload/GUIDES/2026082816532722RVCE.pdf",
+      "checkedAt": "2026-11-19",
+      "versionEvidence": "현재 공식 시행계획 메뉴의 2028 첨부. 34쪽 중33쪽 보관본과 동일, PDF22 접수단위별→선발단위별 수정. 첨부 경로시각을 공식 수정공고일로 단정하지 않음.",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "ref-3aebeda8ba720a99e31d": {
+      "id": "ref-3aebeda8ba720a99e31d",
+      "title": "2028_한성대_시행계획.pdf",
+      "file": "stored/3aebeda8ba720a99e31de5ea232fd77cc14072fc486b9e2ce2d35bd0666fb828.pdf",
+      "sha256": "3aebeda8ba720a99e31de5ea232fd77cc14072fc486b9e2ce2d35bd0666fb828",
+      "bytes": 366306,
+      "pageCount": 16,
+      "printedOffset": 0,
+      "college": "한성대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1sintxk4xb5QpPY1m8_b3_TiRqhRyU-kY/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-28289fd780b6ea525ed9": {
+      "id": "ref-28289fd780b6ea525ed9",
+      "title": "2028_경기대_시행계획.pdf",
+      "file": "stored/28289fd780b6ea525ed9e05ea0a1b65067f6bc97f8ce3a5e6abfc3cce4aa0585.pdf",
+      "sha256": "28289fd780b6ea525ed9e05ea0a1b65067f6bc97f8ce3a5e6abfc3cce4aa0585",
+      "bytes": 415732,
+      "pageCount": 34,
+      "printedOffset": 0,
+      "college": "경기대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1C6uy0vrIcBBGhA8kEi0g2K6HAA3d1IPs/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-9e4f5c6fc79a4412bbc0": {
+      "id": "ref-9e4f5c6fc79a4412bbc0",
+      "title": "2028_한양대(ERICA)_시행계획.pdf",
+      "file": "stored/9e4f5c6fc79a4412bbc01cceaeddc100d58e049e5db92c9224175de265e05c1b.pdf",
+      "sha256": "9e4f5c6fc79a4412bbc01cceaeddc100d58e049e5db92c9224175de265e05c1b",
+      "bytes": 438076,
+      "pageCount": 41,
+      "printedOffset": 0,
+      "college": "한양대(ERICA)",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://goerica.hanyang.ac.kr/admission/html/main/main.asp",
+      "via": "경기도교육청 2028 시행계획 검색기 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-b5866aafd171d497b5ce": {
+      "id": "ref-b5866aafd171d497b5ce",
+      "title": "2028_대진대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/official-daejin-2028.pdf",
+      "sha256": "9c9268f46b6e5451af1644b7c4a507281aafbaf71972300f7d8fd4a55fa567f9",
+      "bytes": 821315,
+      "pageCount": 61,
+      "printedOffset": 0,
+      "college": "대진대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.daejin.ac.kr/detail.do?menuurl=V1eFtRP%2FhAdfBbp9t3CXcw%3D%3D&board_seq=10266&pageNo=1&categoryid=0&userpwd=",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "checkedAt": "2026-11-17"
+    },
+    "ref-e57a134263fd5bca793c": {
+      "id": "ref-e57a134263fd5bca793c",
+      "title": "2028_연세대_시행계획.pdf",
+      "file": "stored/e57a134263fd5bca793cf809eb742fbd35b2d121ad7ca097e00c3db0720293f4.pdf",
+      "sha256": "e57a134263fd5bca793cf809eb742fbd35b2d121ad7ca097e00c3db0720293f4",
+      "bytes": 325645,
+      "pageCount": 35,
+      "printedOffset": 0,
+      "college": "연세대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/16k3PXeqMyAKsEKVZTjb2FuDS8UXBtM0M/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-2d6733846fe9741f98cb": {
+      "id": "ref-2d6733846fe9741f98cb",
+      "title": "2028_서울시립대_시행계획.pdf",
+      "file": "자료/참고자료/공식대조/official-current-uos.pdf",
+      "sha256": "0859d12afbcb15cdbe2853b3a584236ec4ff5d29b4266ad332c5407c05acee75",
+      "bytes": 1836473,
+      "pageCount": 23,
+      "printedOffset": 0,
+      "college": "서울시립대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://admission.uos.ac.kr/admissionNew/noticeBoard/view.do?list_id=OB1&menuid=2002004001000000000&seq=1300&sort=1",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인",
+      "checkedAt": "2026-11-17"
+    },
+    "ref-b81024f08fd67f600e6f": {
+      "id": "ref-b81024f08fd67f600e6f",
+      "title": "2028_서울여대_시행계획.pdf",
+      "file": "stored/b81024f08fd67f600e6f68985e101164ddd2be473ea37bb83bdb8b60996b6ff9.pdf",
+      "sha256": "b81024f08fd67f600e6f68985e101164ddd2be473ea37bb83bdb8b60996b6ff9",
+      "bytes": 658991,
+      "pageCount": 34,
+      "printedOffset": 0,
+      "college": "서울여대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1tt_lsDfbr6zQSp1b_z5DYTmtWH2z85LE/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-e4448a6570b6d9cd7fa9": {
+      "id": "ref-e4448a6570b6d9cd7fa9",
+      "title": "2028_공주대_시행계획.pdf",
+      "file": "stored/e4448a6570b6d9cd7fa96bf0d2f10b0307647e683815c602b985e8ae7060ea5d.pdf",
+      "sha256": "e4448a6570b6d9cd7fa96bf0d2f10b0307647e683815c602b985e8ae7060ea5d",
+      "bytes": 484834,
+      "pageCount": 25,
+      "printedOffset": 0,
+      "college": "공주대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1RyEAeIrGlWMFSjzvVh_dk4JH7CNomUwy/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-cee0c21f5f0c8e0a47e9": {
+      "id": "ref-cee0c21f5f0c8e0a47e9",
+      "title": "2028_부산대_시행계획.pdf",
+      "file": "stored/cee0c21f5f0c8e0a47e94130945a7bbaac606e4bdbaf611ad1b1f54d71bd31ab.pdf",
+      "sha256": "cee0c21f5f0c8e0a47e94130945a7bbaac606e4bdbaf611ad1b1f54d71bd31ab",
+      "bytes": 826487,
+      "pageCount": 35,
+      "printedOffset": 0,
+      "college": "부산대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1GYPfnIWKfKLc9rBQfPPEUSZ20bKK3E1h/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-b1b700f9e8af4a9a13a0": {
+      "id": "ref-b1b700f9e8af4a9a13a0",
+      "title": "2028_숭실대_시행계획.pdf",
+      "file": "stored/b1b700f9e8af4a9a13a0a85cf57467c87e71c0e18fc579b0d9b1deb462009104.pdf",
+      "sha256": "b1b700f9e8af4a9a13a0a85cf57467c87e71c0e18fc579b0d9b1deb462009104",
+      "bytes": 1645085,
+      "pageCount": 44,
+      "printedOffset": 0,
+      "college": "숭실대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://drive.google.com/file/d/1vO74ytDDVvvFslMnEKHkZVN2x9oVXqtc/view",
+      "via": "대학 발간 원문 · 교육연구사 공개 수집본 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "ref-f172e9086da8d3416a74": {
+      "id": "ref-f172e9086da8d3416a74",
+      "title": "2028_경희대_시행계획.pdf",
+      "file": "stored/f172e9086da8d3416a749345663b6148a45903a09b099280999103a4390b4bbd.pdf",
+      "sha256": "f172e9086da8d3416a749345663b6148a45903a09b099280999103a4390b4bbd",
+      "bytes": 15490312,
+      "pageCount": 68,
+      "printedOffset": 0,
+      "college": "경희대",
+      "kind": "대학별 2028 시행계획(공표본)",
+      "url": "https://iphak.khu.ac.kr/main.do",
+      "via": "경기도교육청 2028 검색기 · 이미지 원문 표지 확인 · 대학·캠퍼스·공표학년도 확인, 최종 모집요강 재확인"
+    },
+    "kentech-2028-plan": {
+      "id": "kentech-2028-plan",
+      "title": "KENTECH 2028 입학전형시행계획",
+      "file": "자료/참고자료/공식대조/kentech-2028.pdf",
+      "college": "KENTECH",
+      "url": "https://admission.kentech.ac.kr/detail.do?board_seq=7546&categoryid=236&lang=kor&menuurl=x7xcHqeaRzHQf0KIDM1QYg%3D%3D&pageNo=1&row_num=72&siteName=ipsi",
+      "pageCount": 6,
+      "printedOffset": 1,
+      "kind": "대학 공식 PDF",
+      "via": "",
+      "sha256": "ce89962996150f1f9fdb057b9567ef5b08624ab9e27abe79b7c8fb886cc183d4",
+      "bytes": 152213
+    },
+    "subjects-91b959bfe9d38dfc2268": {
+      "id": "subjects-91b959bfe9d38dfc2268",
+      "title": "가톨릭대학교 「2028학년도 대학입학전형 모집단위별 반영과목」 안내(안)",
+      "file": "자료/참고자료/과목선택/subjects-91b959bfe9d38dfc2268.pdf",
+      "college": "가톨릭대",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=N&fileId=00000000000000240732&fileSn=1&menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000046",
+      "pageCount": 1,
+      "printedOffset": 0,
+      "kind": "대학 제공2028 과목안내 · 문서 자체 변경가능/사전안 지위 유지",
+      "via": "",
+      "sha256": "91b959bfe9d38dfc22682528213424557999f255205fd765e8078abf59261085",
+      "bytes": 49313,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-19",
+      "sourceFilename": "가톨릭대학교 「2028학년도 대학입학전형 모집단위별 반영과목」 안내(안).pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: 현재 공식 시행계획 확보 / 과목안내 claim 직접확인 미완료",
+      "officialPDFURL": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=N&fileId=00000000000000240732&fileSn=1&menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000046",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "대학 공식/어디가 대학제공 원문의 현재 다운로드 경로 및 보관본 동일성 확인"
+    },
+    "subjects-a72d0323c798dfe39d3c": {
+      "id": "subjects-a72d0323c798dfe39d3c",
+      "title": "강원대 2027 학생부위주전형 준비가이드북 · 2028 과목공지 연결",
+      "file": "자료/참고자료/공식대조/subjects-a72d0323c798dfe39d3c-20261118.pdf",
+      "college": "강원대",
+      "url": "https://admission.kangwon.ac.kr/admission/bbs/1147/detail.do?pstSn=1802",
+      "pageCount": 76,
+      "printedOffset": 0,
+      "kind": "2027 가이드북 · 대학2028과목공지의 현행 첨부",
+      "via": "",
+      "sha256": "27296d1d73e372bc87c8e9d17c709f59ac4f0c7ad36b5b01ae7cad27e23272d8",
+      "bytes": 26164791,
+      "applicableYear": "2027 가이드북·대학2028과목안내공지 연결",
+      "publishedDate": null,
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "강원대 2028학년도 대학입학전형 모집단위별 반영과목 안내.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "officialPDFURL": "https://admission.kangwon.ac.kr/admission/cmmn/download.do?dn=20260714042207179.pdf&fn=2027.pdf&path=%2Fbbs%2F20260504144625",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-fe9dec90e8f53454390c": {
+      "id": "subjects-fe9dec90e8f53454390c",
+      "title": "건국대학교 2028 이수 추천 과목",
+      "file": "자료/참고자료/과목선택/subjects-fe9dec90e8f53454390c.pdf",
+      "college": "건국대",
+      "url": "",
+      "pageCount": 1,
+      "printedOffset": 0,
+      "kind": "과목선택 사전안내 · 현재 동일 설명의 공식 재확인 미완료",
+      "via": "",
+      "sha256": "fe9dec90e8f53454390c5c642bba61df5e02c4666773fa1cc753fd681b26a3a0",
+      "bytes": 163215,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-17",
+      "sourceFilename": "건국대학교 2028 이수 추천 과목.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: 공식URL확보/방화벽차단으로본문검증불가"
+    },
+    "subjects-91c684620a271dd54d87": {
+      "id": "subjects-91c684620a271dd54d87",
+      "title": "경북대 2028학년도 고교선택가이드(최종)",
+      "file": "자료/참고자료/공식대조/subjects-91c684620a271dd54d87-20261118.pdf",
+      "college": "경북대",
+      "url": "https://ipsi1.knu.ac.kr/notice/view.php?r=FxlcTx1FVEBHAHIcEBQAECVnJj5HF30RBhdcXA",
+      "pageCount": 1,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 게시안 · 최종 모집요강 아님",
+      "via": "",
+      "sha256": "d682cf5709e82fee7b9d26d8f38e36bc448f1f6653058aa1ead39383ea80e244",
+      "bytes": 77933,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "경북대 2028학년도 고교선택가이드(최종).pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "officialPDFURL": "https://ipsi1.knu.ac.kr/_common/new_download_file.php?file_no=4871&menu=boardfile",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-62c36ab30af117732109": {
+      "id": "subjects-62c36ab30af117732109",
+      "title": "경희대 2028학년도 자연계열 학문분야의 고등학교 교과이수 권장과목 수정 안내_20250828",
+      "file": "자료/참고자료/과목선택/subjects-62c36ab30af117732109.pdf",
+      "college": "경희대",
+      "url": "https://iphak.khu.ac.kr/detail.do?menuurl=wvOt10B5et6zMa%2FM59G%2BxQ%3D%3D&board_seq=16401",
+      "pageCount": 4,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 게시안 · 최종 모집요강 아님",
+      "via": "",
+      "sha256": "62c36ab30af1177321093b9b45ad82d0ecb871b7ad75ad58672a44135ac4fcba",
+      "bytes": 68348,
+      "applicableYear": 2028,
+      "publishedDate": "2025년 8월 수정",
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "경희대 2028학년도 자연계열 학문분야의 고등학교 교과이수 권장과목 수정 안내_20250828.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "officialPDFURL": "https://kr.object.gov-ncloudstorage.com/khuiphakstorage/upload/20250827034540586_2028학년도 경희대학교 자연계열 학문분야의 고등학교 교과이수 권장과목 수정 안내_20250828.pdf",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-a9d62861a28f3312583a": {
+      "id": "subjects-a9d62861a28f3312583a",
+      "title": "국민대 2028학년도 학생부종합전형 모집단위별 교과 이수 추천",
+      "file": "자료/참고자료/과목선택/subjects-a9d62861a28f3312583a.pdf",
+      "college": "국민대",
+      "url": "",
+      "pageCount": 3,
+      "printedOffset": 0,
+      "kind": "과목선택 사전안내 · 현재 동일 설명의 공식 재확인 미완료",
+      "via": "",
+      "sha256": "a9d62861a28f3312583a2d389d48ab797279fec6006d903fc59ba585c2266ee0",
+      "bytes": 120579,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-17",
+      "sourceFilename": "국민대 2028학년도 학생부종합전형 모집단위별 교과 이수 추천.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: 현재 공식 시행계획 확보 / 특정권장표 claim 직접확인 미완료"
+    },
+    "subjects-c5ee5357c89f9d1533e3": {
+      "id": "subjects-c5ee5357c89f9d1533e3",
+      "title": "덕성여대 2028학년도 전공 연계 과목 선택_ASSIST제출",
+      "file": "자료/참고자료/과목선택/subjects-c5ee5357c89f9d1533e3.pdf",
+      "college": "덕성여대",
+      "url": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=N&fileId=00000000000000240976&fileSn=1&menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000099",
+      "pageCount": 1,
+      "printedOffset": 0,
+      "kind": "대학 제공2028 과목안내 · 문서 자체 변경가능/사전안 지위 유지",
+      "via": "",
+      "sha256": "c5ee5357c89f9d1533e311e7a402dd6add53721231e00d3bc6088c8cabf85318",
+      "bytes": 60359,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-19",
+      "sourceFilename": "덕성여대 2028학년도 전공 연계 과목 선택_ASSIST제출.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: 현재 공식 시행계획의 가산규칙 확인 / 학종권장선언 직접확인 미완료",
+      "officialPDFURL": "https://www.adiga.kr/cmm/com/file/fileDown.do?downLogYn=N&fileId=00000000000000240976&fileSn=1&menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000099",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "대학 공식/어디가 대학제공 원문의 현재 다운로드 경로 및 보관본 동일성 확인"
+    },
+    "subjects-9adc574be1f0ee481ca7": {
+      "id": "subjects-9adc574be1f0ee481ca7",
+      "title": "동국대 2028학년도 대입 준비를 위한  모집단위별 전공 관련 교과 영역(최종)",
+      "file": "자료/참고자료/과목선택/subjects-9adc574be1f0ee481ca7.pdf",
+      "college": "동국대",
+      "url": "http://ipsi.dongguk.edu/admission/html/counsel/noticeView.asp?BOARD_IDX=34428&s_cate=BBS0401",
+      "pageCount": 5,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 과목안내 · 자료 자체 변경가능 단서 유지",
+      "via": "",
+      "sha256": "9adc574be1f0ee481ca72848f80c19d1d7684bc830bbdc358e4187b5f61239a5",
+      "bytes": 637969,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "동국대 2028학년도 대입 준비를 위한  모집단위별 전공 관련 교과 영역(최종).pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "officialPDFURL": "http://ipsi.dongguk.edu/upload/file/20250909112759TY9KZE.PDF",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-8e6b9af1f79944a719d1": {
+      "id": "subjects-8e6b9af1f79944a719d1",
+      "title": "부산대 2028학년도 대학입학전형 모집단위별 반영과목_부산대학교_ASSIST 입력용",
+      "file": "자료/참고자료/공식대조/subjects-8e6b9af1f79944a719d1-20261118.pdf",
+      "college": "부산대",
+      "url": "https://go.pusan.ac.kr/college_2016/pages/index.asp?b=B_1_1&bn=48588&m=read&p=50",
+      "pageCount": 1,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 과목안내 · 자료 자체 변경가능 단서 유지",
+      "via": "",
+      "sha256": "c6ba11e264c491c00009c03fa0d918d932e6e44a2046d9d2c15435680e38badb",
+      "bytes": 166953,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "부산대 2028학년도 대학입학전형 모집단위별 반영과목_부산대학교_ASSIST 입력용.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "officialPDFURL": "https://go.pusan.ac.kr/_common/new_download_file.asp?menu=boardfile&file_no=4298",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-a208177b8893ae0fe919": {
+      "id": "subjects-a208177b8893ae0fe919",
+      "title": "서울과학기술대 2028학년도 학생부종합전형 모집단위별 이수 권장과목",
+      "file": "자료/참고자료/과목선택/subjects-a208177b8893ae0fe919.pdf",
+      "college": "서울과학기술대",
+      "url": "https://admission.seoultech.ac.kr/cms/FR_BBS_CON/BoardView.do?BBS_SEQ=454&BOARD_SEQ=3&CONTENTS_NO=1&MENU_ID=380&SITE_NO=2",
+      "pageCount": 2,
+      "printedOffset": 0,
+      "kind": "대학 제공2028 과목안내 · 문서 자체 변경가능/사전안 지위 유지",
+      "via": "",
+      "sha256": "a208177b8893ae0fe9196896c968688704fa859f9c6468cf5852f8a467b4b9c5",
+      "bytes": 77656,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-19",
+      "sourceFilename": "서울과학기술대 2028학년도 학생부종합전형 모집단위별 이수 권장과목.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: current_subject_attachment_unconfirmed",
+      "officialPDFURL": "https://admission.seoultech.ac.kr/ajaxfile/FR_SVC/FileDown.do?BBS_SEQ=454&BOARD_SEQ=3&FILE_SEQ=1&GBN=X01&SITE_NO=2",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "대학 공식/어디가 대학제공 원문의 현재 다운로드 경로 및 보관본 동일성 확인"
+    },
+    "subjects-232163f8507abde055b7": {
+      "id": "subjects-232163f8507abde055b7",
+      "title": "서울시립대학교 2028학년도 모집단위별 반영과목",
+      "file": "자료/참고자료/과목선택/subjects-232163f8507abde055b7.pdf",
+      "college": "서울시립대",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000040",
+      "pageCount": 2,
+      "printedOffset": 0,
+      "kind": "대학 제공2028 과목안내 · 문서 자체 변경가능/사전안 지위 유지",
+      "via": "",
+      "sha256": "232163f8507abde055b7e44373d293c216df65b4f801398b1474facd16dad878",
+      "bytes": 51961,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-19",
+      "sourceFilename": "서울시립대학교 2028학년도 모집단위별 반영과목.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: current_subject_attachment_unconfirmed",
+      "officialPDFURL": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000240569&fileSn=1&menuId=PCUVTINF2000&downLogYn=N&unvCd=0000040&searchSyr=2026",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재어디가대학정보2026탭에대학이등록한2028과목파일직접다운로드. 대학자체홈페이지의최신공지와동일하다는뜻은아님"
+    },
+    "subjects-a5bcadd4b55a8e3c6a93": {
+      "id": "subjects-a5bcadd4b55a8e3c6a93",
+      "title": "성균관대 2028학년도 학생부종합전형 서류평가 개요",
+      "file": "자료/참고자료/과목선택/subjects-a5bcadd4b55a8e3c6a93.pdf",
+      "college": "성균관대",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000133",
+      "pageCount": 1,
+      "printedOffset": 0,
+      "kind": "대학 제공2028 과목안내 · 문서 자체 변경가능/사전안 지위 유지",
+      "via": "",
+      "sha256": "a5bcadd4b55a8e3c6a93c13c75b3e1ec8009083a8bf2f998a684152aa6b01b05",
+      "bytes": 65438,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-19",
+      "sourceFilename": "성균관대 2028학년도 학생부종합전형 서류평가 개요.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: current_subject_attachment_unconfirmed",
+      "officialPDFURL": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000241623&fileSn=1&menuId=PCUVTINF2000&downLogYn=N&unvCd=0000133&searchSyr=2026",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재어디가대학정보2026탭에대학이등록한2028과목파일직접다운로드. 대학자체홈페이지의최신공지와동일하다는뜻은아님"
+    },
+    "subjects-60933d9180294892bd97": {
+      "id": "subjects-60933d9180294892bd97",
+      "title": "숭실대학교 2028학년도 교과목 선택 이수 안내",
+      "file": "자료/참고자료/과목선택/subjects-60933d9180294892bd97.pdf",
+      "college": "숭실대",
+      "url": "",
+      "pageCount": 2,
+      "printedOffset": 0,
+      "kind": "대학 과목선택 사전안내",
+      "via": "",
+      "sha256": "60933d9180294892bd97adee48854ff191837776427771aa2bc69e8dced32ddc",
+      "bytes": 34620,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-17",
+      "sourceFilename": "숭실대학교 2028학년도 교과목 선택 이수 안내.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: current_subject_attachment_unconfirmed"
+    },
+    "subjects-aca08bafda8be0d67d26": {
+      "id": "subjects-aca08bafda8be0d67d26",
+      "title": "아주대학교 2028학년도 모집단위별 고등학교 교과 이수 권장 과목 안내",
+      "file": "자료/참고자료/과목선택/subjects-aca08bafda8be0d67d26.pdf",
+      "college": "아주대",
+      "url": "https://www.iajou.ac.kr/notice/view.php?bn=77457&m_type=ALL&nPage=1",
+      "pageCount": 2,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 과목안내 · 자료 자체 변경가능 단서 유지",
+      "via": "",
+      "sha256": "aca08bafda8be0d67d2608ffcc3cf610717b4c6328b42ea22ed8ff0c5b6a9fef",
+      "bytes": 66782,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "아주대학교 2028학년도 모집단위별 고등학교 교과 이수 권장 과목 안내.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "officialPDFURL": "https://www.iajou.ac.kr/_common/new_download_file.php?file_no=4481&menu=boardfile",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-dff8b8de1ea434063461": {
+      "id": "subjects-dff8b8de1ea434063461",
+      "title": "인하대학교 「2028 자연계열 모집단위 권장 교과영역」 안내",
+      "file": "자료/참고자료/과목선택/subjects-dff8b8de1ea434063461.pdf",
+      "college": "인하대",
+      "url": "https://www.adiga.kr/ucp/uvt/uni/univDetail.do?menuId=PCUVTINF2000&searchSyr=2026&unvCd=0000169",
+      "pageCount": 2,
+      "printedOffset": 0,
+      "kind": "대학 제공2028 과목안내 · 문서 자체 변경가능/사전안 지위 유지",
+      "via": "",
+      "sha256": "dff8b8de1ea4340634614907ca36c3b7a550ad345b5231c5a9e804256aa102b7",
+      "bytes": 648874,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-19",
+      "sourceFilename": "인하대학교 「2028 자연계열 모집단위 권장 교과영역」 안내.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "latestClaimReview": "2026-11-18: current_subject_attachment_unconfirmed",
+      "officialPDFURL": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000241926&fileSn=1&menuId=PCUVTINF2000&downLogYn=N&unvCd=0000169&searchSyr=2026",
+      "currentOfficialAttachmentConfirmed": true,
+      "confirmationScope": "현재어디가대학정보2026탭에대학이등록한2028과목파일직접다운로드. 대학자체홈페이지의최신공지와동일하다는뜻은아님"
+    },
+    "subjects-35f2b55e8e16eea56e0d": {
+      "id": "subjects-35f2b55e8e16eea56e0d",
+      "title": "중앙대 2028 자연계열 이수 권장과목 안내",
+      "file": "자료/참고자료/과목선택/subjects-35f2b55e8e16eea56e0d.pdf",
+      "college": "중앙대",
+      "url": "https://admission.cau.ac.kr/detail.do?board_seq=3092&menuurl=bmyV1ovIAzYtqDXLjUSVtw%3D%3D&pageNo=1",
+      "pageCount": 3,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 게시 과목안내",
+      "via": "",
+      "sha256": "35f2b55e8e16eea56e0d2f9d113c9576cdd481deb02cc7ff381437d8952e22a6",
+      "bytes": 988511,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "folder-current-cau-subjects.pdf",
+      "sourceStatus": "대학 공식 과목선택 안내",
+      "officialPDFURL": "https://admission.cau.ac.kr/files/2026/CAU_2028_subjects.pdf",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-0105c144646f617bd791": {
+      "id": "subjects-0105c144646f617bd791",
+      "title": "충남대 2028학년도 충남대학교 학생부종합전형 권장 이수 과목 안내",
+      "file": "자료/참고자료/과목선택/subjects-0105c144646f617bd791.pdf",
+      "college": "충남대",
+      "url": "https://ipsi.cnu.ac.kr/_prog/_board/?code=notice_faculty&menu_dvs_cd=0101&mode=V&no=2022174&site_dvs_cd=uadm",
+      "pageCount": 5,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 과목안내 · 자료 자체 변경가능 단서 유지",
+      "via": "",
+      "sha256": "0105c144646f617bd79134dd80afa0f5a23d79f00a4be8b309b3ef2bc0581434",
+      "bytes": 106539,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "충남대 2028학년도 충남대학교 학생부종합전형 권장 이수 과목 안내.pdf",
+      "sourceStatus": "대학 과목선택 사전안내",
+      "officialPDFURL": "https://ipsi.cnu.ac.kr/_prog/_board/common/download.php?code=notice_faculty&ntt_no=2022174&atch_no=1",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-0cbc2516f9c9879ff8d9": {
+      "id": "subjects-0cbc2516f9c9879ff8d9",
+      "title": "한양대 2028 대입 관련 이수 권장과목(안)",
+      "file": "자료/참고자료/과목선택/subjects-0cbc2516f9c9879ff8d9.pdf",
+      "college": "한양대",
+      "url": "https://go.hanyang.ac.kr/web/notice/notice_view.do?bn=21094&f=ALL&m_type=IPSI&nPage=1",
+      "pageCount": 1,
+      "printedOffset": 0,
+      "kind": "대학 현재 공식 게시 과목안내",
+      "via": "",
+      "sha256": "0cbc2516f9c9879ff8d99da6d35b5a28805d72f178e6fd49100ee141d86f7684",
+      "bytes": 89035,
+      "applicableYear": 2028,
+      "publishedDate": "2026-07-07",
+      "checkedAt": "2026-11-18",
+      "sourceFilename": "folder-hanyang-current.pdf",
+      "sourceStatus": "대학 공식 과목선택 안내",
+      "officialPDFURL": "https://go.hanyang.ac.kr/file/download.do?menu=boardfile&file_no=3531",
+      "currentOfficialAttachmentConfirmed": true
+    },
+    "subjects-faf17989328942ce5b2d": {
+      "id": "subjects-faf17989328942ce5b2d",
+      "title": "전남대 2028 학종 모집단위별 관련교과 안내(사전)",
+      "file": "자료/참고자료/과목선택/subjects-faf17989328942ce5b2d.pdf",
+      "college": "전남대",
+      "url": "http://admission.jnu.ac.kr/WebApp/web/HOM/COM/Board/board.aspx?bbsMode=download&boardID=393&fileCode=2557923",
+      "pageCount": 4,
+      "printedOffset": 0,
+      "kind": "대학 공식 과목선택 안내",
+      "via": "",
+      "sha256": "faf17989328942ce5b2dfb9f67f505a3bf3f9d09be9545e6295fbfddc09a5aaa",
+      "bytes": 195564,
+      "applicableYear": 2028,
+      "publishedDate": null,
+      "checkedAt": "2026-11-17",
+      "sourceFilename": "folder-jnu-current.pdf",
+      "sourceStatus": "대학 공식 과목선택 안내",
+      "crossCheckAt": "2026-11-19",
+      "crossCheckURL": "https://www.adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000241216&fileSn=1&menuId=PCUVTINF2000&downLogYn=N&unvCd=0000023&searchSyr=2026",
+      "crossCheckStatus": "어디가첨부는3쪽175002bytes/2025-08-25작성. 기존대학직접첨부는4쪽195564bytes/개편모집단위반영본으로더신규일수있어교체하지말것. 해당설명문구동일함만보강. 오늘직접대학URL은error600HTML반환. 기존2026-11-17공식첨부확인이력유지."
+    },
+    "official2-a98e6200a8b18d3d6d3e": {
+      "file": "자료/참고자료/공식대조/official2-a98e6200a8b18d3d6d3e-20261118.pdf",
+      "sha256": "a98e6200a8b18d3d6d3ea2a5a232a20309da119b9fd0186c485cfca47e47631a",
+      "bytes": 652389,
+      "pageCount": 14,
+      "id": "official2-a98e6200a8b18d3d6d3e",
+      "url": "https://www.iajou.ac.kr/notice/view.php?bn=78389",
+      "officialPDFURL": "https://www.iajou.ac.kr/_common/new_download_file.php?file_no=4581&menu=boardfile",
+      "checkedAt": "2026-11-18",
+      "currentOfficialAttachmentConfirmed": true,
+      "kind": "3대학 공식 공동연구 가이드 · 전형별 필수요건 표 아님",
+      "applicableYear": 2028,
+      "title": "숭실·아주·인하 2028 대입 평가방안 공동 과목선택 가이드",
+      "college": "숭실대·아주대·인하대",
+      "printedOffset": null
+    },
+    "kcue-subjects-2028-20250930": {
+      "id": "kcue-subjects-2028-20250930",
+      "title": "대교협 2028 반영·권장과목 자료집 · 2025.9.30 기준",
+      "college": "공통",
+      "file": "자료/참고자료/공통/대교협_2028_반영권장과목_20250930기준.pdf",
+      "sha256": "1edf7f8cdba343fc47b30348b400689d661cfbab70c11d40f92703894e673ee5",
+      "bytes": 1433679,
+      "pageCount": 127,
+      "printedOffset": 0,
+      "kind": "대교협 종합자료 · 대학별 현행 원문 우선",
+      "applicableYear": 2028,
+      "checkedAt": "2026-11-19",
+      "dataAsOf": "2025-09-30",
+      "url": "https://www.ice.go.kr/upload/hakjeom/na/bbs_1571/2026/04/004228edf02902ed5bb3bb9fdae0ab87.pdf",
+      "sourceURL": "https://www.adiga.kr/uct/ces/archiveView.do?menuId=PCUCTCES1000&prtlBbsId=26239",
+      "sourceStatus": "2025.9.30 어디가 탑재 기준의 대학별 안내 취합본. 교육청 공식 배포본을 보관. 더 최근 대학 공지·시행계획을 우선하며 취합 차이를 확인해 활용."
+    },
+    "bookmark-dku-subjects-2028": {
+      "id": "bookmark-dku-subjects-2028",
+      "title": "단국대학교2028학년도 모집단위별 이수 권장 과목 안내 · 2025.8 발표 참고안",
+      "file": "자료/참고자료/과목선택/단국대_2028_과목안내_공식202508.pdf",
+      "sha256": "91a3ab8c5f23348f0e8c2156f906d26664b51e66fa751fe99718f2285179620f",
+      "bytes": 75684,
+      "pageCount": 1,
+      "printedOffset": 0,
+      "college": "단국대",
+      "kind": "대학 공식 2028 과목선택 참고안 · 변경가능",
+      "url": "https://ipsi.dankook.ac.kr/jukjeon/notice/list.html?bbsid=juk_info&bltn_seq=48350&mode=view",
+      "officialPDFURL": "https://ipsi.dankook.ac.kr/bbs/filedown.php?bbsid=juk_info&file_seq=6515",
+      "applicableYear": 2028,
+      "sourcePublicationDate": "2025-08-29",
+      "checkedAt": "2026-11-19"
+    },
+    "bookmark-cbnu-subjects-2028": {
+      "id": "bookmark-cbnu-subjects-2028",
+      "title": "충북대학교2028학년도 모집단위별 관련 교과 안내 · 2025.8 발표 참고안",
+      "file": "자료/참고자료/과목선택/충북대_2028_과목안내_공식202508.pdf",
+      "sha256": "5f053c6019de765495790d5154254a4e54d08cdde5151a712e65be93aa38d825",
+      "bytes": 58018,
+      "pageCount": 1,
+      "printedOffset": 0,
+      "college": "충북대",
+      "kind": "대학 공식 2028 과목선택 참고안 · 변경가능",
+      "url": "https://ipsi.chungbuk.ac.kr/kor/BBSMSTR_000000000051/21872/view.do",
+      "officialPDFURL": "https://ipsi.chungbuk.ac.kr/cmm/fms/FileDown.do?atchFileId=FILE_000000000003052SnVER&fileSn=0",
+      "applicableYear": 2028,
+      "sourcePublicationDate": "2025-08-08",
+      "checkedAt": "2026-11-19"
+    },
+    "kcue-2028-basic-202603": {
+      "id": "kcue-2028-basic-202603",
+      "title": "한국대학교육협의회 2028학년도 대학입학전형기본사항(2026.03개정)",
+      "file": "자료/참고자료/공통/대교협_2028_대입기본사항_202603개정.pdf",
+      "sha256": "fdc064cc00b0576d70e9a62cefd497796221ba8cf20369d1e6161dda39c71893",
+      "bytes": 1097903,
+      "pageCount": 55,
+      "printedOffset": 4,
+      "college": "공통",
+      "kind": "대교협 2028 공통 지원규정 · 2026.03 개정",
+      "url": "https://www.adiga.kr/uct/ces/archiveView.do?menuId=PCUCTCES1000&prtlBbsId=25989",
+      "officialPDFURL": "https://adiga.kr/cmm/com/file/fileDown.do?fileId=00000000000000246044&fileSn=2",
+      "applicableYear": 2028,
+      "sourcePublicationDate": "2026-03",
+      "checkedAt": "2026-11-19"
+    },
+    "snu-interview-examples-2028-20260923": {
+      "id": "snu-interview-examples-2028-20260923",
+      "title": "서울대 2028 일반전형 면접 예시문항 · 2026.9.23",
+      "file": "자료/참고자료/서울대/2028_일반전형_면접예시문항_20260923.pdf",
+      "college": "서울대",
+      "url": "https://admission.snu.ac.kr/undergraduate/notice?bbsidx=176144&md=v",
+      "pageCount": 53,
+      "printedOffset": 0,
+      "kind": "대학 공식 예시문항 · 학교 보관본",
+      "via": "공식 게시 제목·공개일·53쪽 구성 대조. 직접 첨부는 404로 학교 입시다운로드자료모음 보관본 사용. 원문 전체 보존.",
+      "sha256": "58f27b79a6048282d0694cd6ca767a11b0f1f0842b61f92f1b71b1159747c225",
+      "bytes": 729402,
+      "checkedAt": "2026-11-19",
+      "applicableYear": 2028
+    }
+  },
+  "colleges": [
+    {
+      "name": "가천대",
+      "page": 98,
+      "endPage": 102
+    },
+    {
+      "name": "가톨릭대",
+      "page": 103,
+      "endPage": 106
+    },
+    {
+      "name": "강남대",
+      "page": 107,
+      "endPage": 108
+    },
+    {
+      "name": "강서대",
+      "page": 109,
+      "endPage": 109
+    },
+    {
+      "name": "강원대",
+      "page": 110,
+      "endPage": 115
+    },
+    {
+      "name": "건국대",
+      "page": 116,
+      "endPage": 118
+    },
+    {
+      "name": "건국대(글로컬)",
+      "page": 119,
+      "endPage": 120
+    },
+    {
+      "name": "경기대",
+      "page": 121,
+      "endPage": 123
+    },
+    {
+      "name": "경동대",
+      "page": 124,
+      "endPage": 125
+    },
+    {
+      "name": "경북대",
+      "page": 126,
+      "endPage": 129
+    },
+    {
+      "name": "경상국립대",
+      "page": 130,
+      "endPage": 133
+    },
+    {
+      "name": "경희대",
+      "page": 134,
+      "endPage": 137
+    },
+    {
+      "name": "고려대",
+      "page": 138,
+      "endPage": 140
+    },
+    {
+      "name": "고려대(세종)",
+      "page": 141,
+      "endPage": 143
+    },
+    {
+      "name": "광운대",
+      "page": 144,
+      "endPage": 146
+    },
+    {
+      "name": "공주대",
+      "page": 147,
+      "endPage": 150
+    },
+    {
+      "name": "국민대",
+      "page": 151,
+      "endPage": 153
+    },
+    {
+      "name": "단국대",
+      "page": 154,
+      "endPage": 155
+    },
+    {
+      "name": "단국대(천안)",
+      "page": 156,
+      "endPage": 158
+    },
+    {
+      "name": "대진대",
+      "page": 159,
+      "endPage": 160
+    },
+    {
+      "name": "덕성여대",
+      "page": 161,
+      "endPage": 163
+    },
+    {
+      "name": "동국대",
+      "page": 164,
+      "endPage": 167
+    },
+    {
+      "name": "동국대(WISE)",
+      "page": 168,
+      "endPage": 170
+    },
+    {
+      "name": "동덕여대",
+      "page": 171,
+      "endPage": 172
+    },
+    {
+      "name": "동양대(동두천)",
+      "page": 173,
+      "endPage": 173
+    },
+    {
+      "name": "명지대",
+      "page": 174,
+      "endPage": 177
+    },
+    {
+      "name": "부산대",
+      "page": 178,
+      "endPage": 181
+    },
+    {
+      "name": "삼육대",
+      "page": 182,
+      "endPage": 184
+    },
+    {
+      "name": "상명대",
+      "page": 185,
+      "endPage": 186
+    },
+    {
+      "name": "상명대(천안)",
+      "page": 187,
+      "endPage": 188
+    },
+    {
+      "name": "서강대",
+      "page": 189,
+      "endPage": 191
+    },
+    {
+      "name": "서경대",
+      "page": 192,
+      "endPage": 193
+    },
+    {
+      "name": "서울과학기술대",
+      "page": 194,
+      "endPage": 196
+    },
+    {
+      "name": "서울대",
+      "page": 197,
+      "endPage": 200
+    },
+    {
+      "name": "서울시립대",
+      "page": 201,
+      "endPage": 203
+    },
+    {
+      "name": "서울여대",
+      "page": 204,
+      "endPage": 206
+    },
+    {
+      "name": "성결대",
+      "page": 207,
+      "endPage": 209
+    },
+    {
+      "name": "성공회대",
+      "page": 210,
+      "endPage": 211
+    },
+    {
+      "name": "성균관대",
+      "page": 212,
+      "endPage": 216
+    },
+    {
+      "name": "성신여대",
+      "page": 217,
+      "endPage": 219
+    },
+    {
+      "name": "세종대",
+      "page": 220,
+      "endPage": 223
+    },
+    {
+      "name": "수원대",
+      "page": 224,
+      "endPage": 225
+    },
+    {
+      "name": "숙명여대",
+      "page": 226,
+      "endPage": 228
+    },
+    {
+      "name": "숭실대",
+      "page": 229,
+      "endPage": 231
+    },
+    {
+      "name": "신한대",
+      "page": 232,
+      "endPage": 234
+    },
+    {
+      "name": "아주대",
+      "page": 235,
+      "endPage": 238
+    },
+    {
+      "name": "안양대",
+      "page": 239,
+      "endPage": 240
+    },
+    {
+      "name": "연세대",
+      "page": 241,
+      "endPage": 245
+    },
+    {
+      "name": "연세대(미래)",
+      "page": 246,
+      "endPage": 248
+    },
+    {
+      "name": "용인대",
+      "page": 249,
+      "endPage": 250
+    },
+    {
+      "name": "을지대",
+      "page": 251,
+      "endPage": 252
+    },
+    {
+      "name": "이화여대",
+      "page": 253,
+      "endPage": 255
+    },
+    {
+      "name": "인천가톨릭대",
+      "page": 256,
+      "endPage": 256
+    },
+    {
+      "name": "인천대",
+      "page": 257,
+      "endPage": 258
+    },
+    {
+      "name": "인하대",
+      "page": 259,
+      "endPage": 261
+    },
+    {
+      "name": "전남대",
+      "page": 262,
+      "endPage": 265
+    },
+    {
+      "name": "전북대",
+      "page": 266,
+      "endPage": 268
+    },
+    {
+      "name": "제주대",
+      "page": 269,
+      "endPage": 271
+    },
+    {
+      "name": "중부대(고양)",
+      "page": 272,
+      "endPage": 273
+    },
+    {
+      "name": "중앙대",
+      "page": 274,
+      "endPage": 277
+    },
+    {
+      "name": "차의과학대",
+      "page": 278,
+      "endPage": 279
+    },
+    {
+      "name": "총신대",
+      "page": 280,
+      "endPage": 281
+    },
+    {
+      "name": "충남대",
+      "page": 282,
+      "endPage": 289
+    },
+    {
+      "name": "충북대",
+      "page": 290,
+      "endPage": 292
+    },
+    {
+      "name": "평택대",
+      "page": 293,
+      "endPage": 294
+    },
+    {
+      "name": "한경국립대",
+      "page": 295,
+      "endPage": 297
+    },
+    {
+      "name": "한국공학대",
+      "page": 298,
+      "endPage": 300
+    },
+    {
+      "name": "한국교원대",
+      "page": 301,
+      "endPage": 302
+    },
+    {
+      "name": "한국교통대",
+      "page": 303,
+      "endPage": 304
+    },
+    {
+      "name": "한국기술교대",
+      "page": 305,
+      "endPage": 306
+    },
+    {
+      "name": "한국성서대",
+      "page": 307,
+      "endPage": 308
+    },
+    {
+      "name": "한국외국어대",
+      "page": 309,
+      "endPage": 311
+    },
+    {
+      "name": "한국항공대",
+      "page": 312,
+      "endPage": 313
+    },
+    {
+      "name": "한성대",
+      "page": 314,
+      "endPage": 315
+    },
+    {
+      "name": "한세대",
+      "page": 316,
+      "endPage": 317
+    },
+    {
+      "name": "한신대",
+      "page": 318,
+      "endPage": 319
+    },
+    {
+      "name": "한양대",
+      "page": 320,
+      "endPage": 323
+    },
+    {
+      "name": "한양대(ERICA)",
+      "page": 324,
+      "endPage": 326
+    },
+    {
+      "name": "협성대",
+      "page": 327,
+      "endPage": 328
+    },
+    {
+      "name": "홍익대",
+      "page": 329,
+      "endPage": 330
+    },
+    {
+      "name": "홍익대(세종)",
+      "page": 331,
+      "endPage": 332
+    },
+    {
+      "name": "화성의과학대",
+      "page": 333,
+      "endPage": 335
+    },
+    {
+      "name": "UNIST",
+      "page": 51,
+      "endPage": 52,
+      "sharedSection": true
+    },
+    {
+      "name": "POSTECH",
+      "page": 51,
+      "endPage": 52,
+      "sharedSection": true
+    },
+    {
+      "name": "GIST",
+      "page": 52,
+      "endPage": 52,
+      "sharedSection": true
+    },
+    {
+      "name": "KENTECH",
+      "page": 51,
+      "endPage": 52,
+      "sharedSection": true
+    },
+    {
+      "name": "KAIST",
+      "page": 51,
+      "endPage": 52,
+      "sharedSection": true
+    },
+    {
+      "name": "한동대",
+      "page": 49,
+      "endPage": 49,
+      "sharedSection": true
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"name": "sen-jinhak-viewer", "private": true, "type": "module", "scripts": {"build": "python build.py", "check": "node --check src/app.js && node --check src/reader.js && node --check src/storage.js"}, "version": "1.0.0"}

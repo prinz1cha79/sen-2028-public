@@ -1,0 +1,10 @@
+node_modules/
+*.tar.gz
+__pycache__/
+.sites-workflow/
+
+.wrangler/
+work/
+dist/
+
+/자료/참고자료/대학별원문/
