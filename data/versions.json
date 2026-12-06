@@ -3588,6 +3588,16 @@
             664
           ],
           "status": "verified"
+        },
+        "review-gachon98-regional-physician-20260316": {
+          "page": 98,
+          "rect": [
+            32,
+            664,
+            212,
+            724
+          ],
+          "status": "verified"
         }
       },
       "sha256": "e7a48b8e8e5ed71c9de0f4b592e2c365f8f641ac73042ea72b875389fb7645d3"

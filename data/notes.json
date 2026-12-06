@@ -11920,5 +11920,22 @@
         "origin": null
       }
     ]
+  },
+  {
+    "id": "review-gachon98-regional-physician-20260316",
+    "college": "가천대",
+    "page": 98,
+    "rect": [
+      32,
+      664,
+      212,
+      724
+    ],
+    "size": 7,
+    "title": "지역의사선발전형 신설 참고",
+    "text": "사실: 지역의사선발 특별전형 신설\n한국대학교육협의회 2026.03.16\n근거: 인쇄22쪽 / PDF26쪽\n해석: 지원자격·운영 조건은\n대학별 최신 모집요강 확인",
+    "origin": "teacher",
+    "targets": [],
+    "url": "https://kcue.or.kr/news/sub02/sub01.php?at=view&idx=2764740"
   }
 ]
